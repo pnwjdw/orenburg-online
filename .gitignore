@@ -1,0 +1,13 @@
+/target/
+/userdata/
+/assets/maps/
+/assets/characters/
+/assets/vehicles/
+/assets/map-plaques/
+*.exe
+*.pdb
+*.log
+*.zip
+.idea/
+.vscode/
+.env
