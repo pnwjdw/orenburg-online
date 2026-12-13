@@ -1,0 +1,80 @@
+[workspace]
+members = ["crates/oren_interact", "tools/mapgen", "crates/oren_client", "crates/oren_shared", "crates/oren_net", "crates/oren_env", "crates/oren_chat", "crates/oren_sim", "crates/oren_server", "crates/oren_persist", "crates/oren_characters", "crates/oren_media", "crates/oren_vehicles", "crates/oren_audio", "crates/oren_weapons"]
+resolver = "3"
+exclude = ["third_party/encase", "third_party/encase_derive", "third_party/encase_derive_impl", "third_party/dear-imgui-rs-0.22.0", "third_party/rstar-0.13.1", "third_party/bevy_render-0.20.1"]
+
+[patch.crates-io]
+bevy_render = { path = "third_party/bevy_render-0.20.1" }
+dear-imgui-rs = { path = "third_party/dear-imgui-rs-0.22.0" }
+encase = { path = "third_party/encase" }
+encase_derive = { path = "third_party/encase_derive" }
+encase_derive_impl = { path = "third_party/encase_derive_impl" }
+rstar = { path = "third_party/rstar-0.13.1" }
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.cargo]
+unused_dependencies = "deny"
+unused_workspace_dependencies = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[workspace.dependencies]
+oren_interact = { version = "=0.1.0", path = "crates/oren_interact" }
+base64 = "=0.22.1"
+avian3d = { version = "=0.8.0", default-features = false, features = ["3d", "parry-f32", "xpbd_joints", "enhanced-determinism", "serialize"] }
+oren_characters = { version = "=0.1.0", path = "crates/oren_characters" }
+bevy_time = { version = "=0.20.1", default-features = false, features = ["std"] }
+bevy_math = { version = "=0.20.1", default-features = false, features = ["std"] }
+oren_shared = { version = "=0.1.0", path = "crates/oren_shared" }
+oren_net = { version = "=0.1.0", path = "crates/oren_net" }
+oren_env = { version = "=0.1.0", path = "crates/oren_env" }
+oren_chat = { version = "=0.1.0", path = "crates/oren_chat" }
+oren_sim = { version = "=0.1.0", path = "crates/oren_sim" }
+oren_mapgen = { version = "=0.1.0", path = "tools/mapgen" }
+oren_persist = { version = "=0.1.0", path = "crates/oren_persist" }
+oren_media = { version = "=0.1.0", path = "crates/oren_media" }
+oren_audio = { version = "=0.1.0", path = "crates/oren_audio" }
+oren_vehicles = { version = "=0.1.0", path = "crates/oren_vehicles" }
+oren_weapons = { version = "=0.1.0", path = "crates/oren_weapons" }
+ctrlc = "3.5"
+bevy_app = { version = "=0.20.1", default-features = false, features = ["std"] }
+bevy_ecs = { version = "=0.20.1", default-features = false, features = ["std"] }
+bevy_input = { version = "=0.20.1", default-features = false, features = ["std", "serialize", "keyboard", "mouse"] }
+ron = "0.12"
+thiserror = "2.0"
+tracing = "=0.1.44"
+tracing-subscriber = { version = "=0.3.23", default-features = false, features = ["std", "fmt", "registry", "env-filter"] }
+bevy = { version = "=0.20.1", default-features = false, features = ["std", "default_app", "3d_bevy_render", "scene", "bevy_winit", "multi_threaded", "x11", "keyboard", "mouse", "png"] }
+dear-imgui-bevy = { version = "=0.22.0", default-features = false, features = ["render"] }
+dear-imgui-rs = { version = "=0.22.0", features = ["build-from-source", "system-clipboard"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+png = "=0.18.1"
+wgpu = { version = "=30.0.2", default-features = false, features = ["dx12", "vulkan"] }
+cpal = { version = "=0.17.3", default-features = false }
+windows = { version = "=0.62.2", features = ["Win32_Foundation", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_System_SystemInformation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }
+winit = { version = "=0.30.13", default-features = false, features = ["rwh_06", "x11"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = false
+codegen-units = 16
+strip = "debuginfo"
