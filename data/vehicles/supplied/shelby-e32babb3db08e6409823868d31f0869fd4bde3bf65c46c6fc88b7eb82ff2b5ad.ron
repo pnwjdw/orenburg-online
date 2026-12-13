@@ -1,0 +1,130 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "shelby",
+            name: "shelby",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.2730526, -0.0),
+                wheelbase_m: 2.9840002,
+                track_m: (1.72, 1.714),
+                wheel_radius_m: 0.38804996,
+                rear_wheel_radius_m: Some(0.38804996),
+                peak_power_kw: 389.78787,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.091618,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "shelby_bnt_fordmustv_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_fbmp_fordmustv_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_fbmp_fordmustv_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_rbmp_fordmustv_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_rbmp_fordmustv_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_rf_fordmustv_t2",
+            name: "Крепление на крыше 2",
+            slot: Roof,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_spl_fordmustv_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+        (
+            id: "shelby_spl_fordmustv_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "dff_cc36c3a40b58c004053da0776c0a76dd",
+            vehicles: [
+                "shelby",
+            ],
+        ),
+    ],
+)

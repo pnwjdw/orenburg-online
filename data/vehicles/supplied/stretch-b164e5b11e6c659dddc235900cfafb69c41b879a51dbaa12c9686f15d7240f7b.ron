@@ -1,0 +1,88 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "stretch",
+            name: "stretch",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.51284933, -0.0),
+                wheelbase_m: 3.836,
+                track_m: (1.8279998, 1.8279998),
+                wheel_radius_m: 0.4203485,
+                peak_power_kw: 345.12463,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 240.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.8799453,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "stretch_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "stretch_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "stretch_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "stretch_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_stretch_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "stretch_fbmp",
+            vehicles: [
+                "stretch",
+            ],
+        ),
+        (
+            id: "rbmp_stretch_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "stretch_rbmp",
+            vehicles: [
+                "stretch",
+            ],
+        ),
+        (
+            id: "spl_stretch_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "stretch_spl",
+            vehicles: [
+                "stretch",
+            ],
+        ),
+        (
+            id: "exh_stretch_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "stretch_exh",
+            vehicles: [
+                "stretch",
+            ],
+        ),
+    ],
+)

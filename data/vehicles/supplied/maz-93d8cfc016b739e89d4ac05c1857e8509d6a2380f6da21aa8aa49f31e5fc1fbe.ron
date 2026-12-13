@@ -1,0 +1,124 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "maz",
+            name: "maz",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.7350259, -0.0),
+                wheelbase_m: 4.155,
+                track_m: (2.06, 2.06),
+                wheel_radius_m: 0.51604956,
+                peak_power_kw: 336.93332,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 110.0,
+                    measurement_speed_kmh: 88.0,
+                    acceleration_seconds: 6.126427,
+                    braking_distance_m: 32.912,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "maz_fbmp",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "maz_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "maz_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "maz_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_maz_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "maz_fbmp",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "fbmp_maz_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "maz_fbmp",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "bnt_maz_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "maz_bnt",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "bnt_maz_t2",
+            name: "Накладка капота 2",
+            slot: Hood,
+            fit: "maz_bnt",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "rf_maz_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "maz_rf",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "exh_maz_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "maz_exh",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "exh_maz_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "maz_exh",
+            vehicles: [
+                "maz",
+            ],
+        ),
+        (
+            id: "exh_maz_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "maz_exh",
+            vehicles: [
+                "maz",
+            ],
+        ),
+    ],
+)

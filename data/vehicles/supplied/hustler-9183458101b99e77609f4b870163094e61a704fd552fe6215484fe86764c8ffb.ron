@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "hustler",
+            name: "hustler",
+            handling: (
+                mass_kg: 1000.0,
+                center_of_mass_m: (0.0, 0.6287294, -0.3),
+                wheelbase_m: 2.674386,
+                track_m: (1.32315, 1.3231366),
+                wheel_radius_m: 0.3582,
+                peak_power_kw: 13.434344,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 4,
+                front_brake_share: 0.65,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 70.0,
+                    measurement_speed_kmh: 56.0,
+                    acceleration_seconds: 16.37427,
+                    braking_distance_m: 11.9168005,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

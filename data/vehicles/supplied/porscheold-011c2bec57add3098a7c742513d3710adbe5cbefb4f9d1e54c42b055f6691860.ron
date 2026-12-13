@@ -1,0 +1,47 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "porscheold",
+            name: "porscheold",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.29030058, -0.0),
+                wheelbase_m: 2.4676929,
+                track_m: (1.588, 1.642495),
+                wheel_radius_m: 0.34501362,
+                rear_wheel_radius_m: Some(0.34501365),
+                peak_power_kw: 406.02902,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 294.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_f78590a288a88951721e035718cf7e8c",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "porscheold_rbmp_porscheold_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_f78590a288a88951721e035718cf7e8c",
+            vehicles: [
+                "porscheold",
+            ],
+        ),
+    ],
+)

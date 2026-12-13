@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "kamaz",
+            name: "КамАЗ",
+            handling: (
+                mass_kg: 7400.0,
+                center_of_mass_m: (0.0, 0.6776438, -0.0),
+                wheelbase_m: 4.1335573,
+                track_m: (2.1599998, 1.9999999),
+                wheel_radius_m: 0.5675116,
+                rear_wheel_radius_m: Some(0.5692687),
+                peak_power_kw: 176.5,
+                first_gear_tractive_force_n: Some(33393.24),
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 10,
+                front_brake_share: 0.62,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 80.0,
+                    measurement_speed_kmh: 64.0,
+                    acceleration_seconds: 14.5,
+                    braking_distance_m: 20.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_85b7f925ce0379c01a1f4d37e5bac3fe",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "kamaz_fbmp_kamaz_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_85b7f925ce0379c01a1f4d37e5bac3fe",
+            vehicles: [
+                "kamaz",
+            ],
+        ),
+    ],
+)

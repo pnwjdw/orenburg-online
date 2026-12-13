@@ -1,0 +1,38 @@
+//! Deterministic projected OSM geometry generation and map tile storage.
+
+pub mod areas;
+pub mod cartography;
+pub mod chunks;
+pub mod cutout;
+pub mod extract;
+pub mod facade_geometry;
+pub mod facade_source;
+pub mod footprint;
+pub mod generate;
+mod grading;
+pub mod island;
+pub mod material;
+pub mod meshes;
+pub mod metrics;
+pub mod node_index;
+mod pbf_body;
+pub mod pbf_header;
+pub mod pbf_stream;
+mod pbf_wire;
+pub mod preview;
+pub mod projected_elevation;
+pub mod projection;
+pub mod rings;
+pub mod road;
+pub mod shoreline;
+pub mod storage;
+pub mod streaming;
+pub mod tags;
+pub mod terrain;
+pub mod terrain_mesh;
+pub mod terrarium;
+pub mod tile_builder;
+pub mod tile_data;
+pub mod tile_mesh;
+pub mod triangulate;
+pub mod ways;

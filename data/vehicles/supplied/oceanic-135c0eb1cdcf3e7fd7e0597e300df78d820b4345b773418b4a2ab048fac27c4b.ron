@@ -1,0 +1,201 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "oceanic",
+            name: "oceanic",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.6657713, -0.0),
+                wheelbase_m: 2.54,
+                track_m: (1.4399999, 1.424),
+                wheel_radius_m: 0.30983952,
+                peak_power_kw: 233.46667,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 160.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "oceanic_fbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "oceanic_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "oceanic_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "oceanic_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "oceanic_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_oceanic_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "oceanic_fbmp",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "fbmp_oceanic_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "oceanic_fbmp",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "fbmp_oceanic_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "oceanic_fbmp",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "spl_oceanic_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "oceanic_spl",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "spl_oceanic_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "oceanic_spl",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "spl_oceanic_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "oceanic_spl",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "spl_oceanic_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "oceanic_spl",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "bnt_oceanic_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "oceanic_bnt",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "rf_oceanic_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "oceanic_rf",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "rf_oceanic_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "oceanic_rf",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "rf_oceanic_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "oceanic_rf",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "rf_oceanic_t4",
+            name: "Накладка крыши 4",
+            slot: Roof,
+            fit: "oceanic_rf",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "exh_oceanic_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "oceanic_exh",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "exh_oceanic_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "oceanic_exh",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "exh_oceanic_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "oceanic_exh",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+        (
+            id: "exh_oceanic_t4",
+            name: "Выхлоп 4",
+            slot: Exhaust,
+            fit: "oceanic_exh",
+            vehicles: [
+                "oceanic",
+            ],
+        ),
+    ],
+)

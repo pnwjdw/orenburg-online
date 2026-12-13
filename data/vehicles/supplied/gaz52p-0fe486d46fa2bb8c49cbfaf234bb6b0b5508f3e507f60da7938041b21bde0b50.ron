@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "gaz52p",
+            name: "gaz52p",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.58998036, -0.0),
+                wheelbase_m: 2.7134228,
+                track_m: (1.7837771, 1.7837771),
+                wheel_radius_m: 0.4680374,
+                peak_power_kw: 377.84094,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 235.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

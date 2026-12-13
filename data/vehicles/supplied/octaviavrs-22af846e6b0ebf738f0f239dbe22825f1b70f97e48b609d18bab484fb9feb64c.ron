@@ -1,0 +1,99 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "octaviavrs",
+            name: "octaviavrs",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.38724145, -0.0),
+                wheelbase_m: 2.9724998,
+                track_m: (1.7120003, 1.7119999),
+                wheel_radius_m: 0.3732702,
+                peak_power_kw: 324.82324,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 38.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "octaviavrs_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "octaviavrs_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "octaviavrs_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "octaviavrs_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_octaviavrs_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "octaviavrs_fbmp",
+            vehicles: [
+                "octaviavrs",
+            ],
+        ),
+        (
+            id: "rbmp_octaviavrs_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "octaviavrs_rbmp",
+            vehicles: [
+                "octaviavrs",
+            ],
+        ),
+        (
+            id: "spl_octaviavrs_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "octaviavrs_spl",
+            vehicles: [
+                "octaviavrs",
+            ],
+        ),
+        (
+            id: "spl_octaviavrs_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "octaviavrs_spl",
+            vehicles: [
+                "octaviavrs",
+            ],
+        ),
+        (
+            id: "rf_octaviavrs_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "octaviavrs_rf",
+            vehicles: [
+                "octaviavrs",
+            ],
+        ),
+    ],
+)

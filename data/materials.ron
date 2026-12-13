@@ -1,0 +1,44 @@
+// Response of surfaces to bullets and impacts. Footsteps, tyres and bullets
+// share the material ids; tyre grip stays in surfaces.ron.
+// penetration: Some(fraction of damage retained) for thin obstacles, None stops.
+(
+    version: 1,
+    fallback: "concrete",
+    materials: [
+        (id:"concrete",penetration:None,thickness:0.20,effect:Dust,ricochet:0.06,decal_seconds:40.0),
+        (id:"plaster",penetration:None,thickness:0.12,effect:Dust,ricochet:0.02,decal_seconds:40.0),
+        (id:"asphalt",penetration:None,thickness:0.10,effect:Dust,ricochet:0.08,decal_seconds:30.0),
+        (id:"tile",penetration:None,thickness:0.08,effect:Dust,ricochet:0.07,decal_seconds:30.0),
+        (id:"brick",penetration:None,thickness:0.25,effect:BrickDust,ricochet:0.04,decal_seconds:40.0),
+        (id:"metal_sheet",penetration:Some(0.75),thickness:0.002,effect:Sparks,ricochet:0.15,decal_seconds:60.0),
+        (id:"metal_heavy",penetration:None,thickness:0.03,effect:Sparks,ricochet:0.25,decal_seconds:60.0),
+        (id:"car_body",penetration:Some(0.70),thickness:0.002,effect:Sparks,ricochet:0.10,decal_seconds:120.0),
+        (id:"glass",penetration:Some(0.90),thickness:0.006,effect:Cracks,ricochet:0.0,decal_seconds:120.0),
+        (id:"wood",penetration:Some(0.60),thickness:0.03,effect:Splinters,ricochet:0.0,decal_seconds:40.0),
+        (id:"plastic",penetration:Some(0.85),thickness:0.004,effect:Shards,ricochet:0.0,decal_seconds:30.0),
+        (id:"dirt",penetration:None,thickness:0.30,effect:Soil,ricochet:0.0,decal_seconds:20.0),
+        (id:"gravel",penetration:None,thickness:0.30,effect:Soil,ricochet:0.05,decal_seconds:20.0),
+        (id:"grass",penetration:None,thickness:0.30,effect:Soil,ricochet:0.0,decal_seconds:15.0),
+        (id:"snow",penetration:None,thickness:0.30,effect:Snow,ricochet:0.0,decal_seconds:15.0),
+        (id:"ice",penetration:None,thickness:0.10,effect:Snow,ricochet:0.10,decal_seconds:20.0),
+        (id:"water",penetration:None,thickness:0.50,effect:Splash,ricochet:0.02,decal_seconds:0.0),
+        (id:"flesh",penetration:None,thickness:0.25,effect:Flesh,ricochet:0.0,decal_seconds:0.0),
+    ],
+    // Training ground bodies by name (data/arena.ron), as drawn.
+    arena: [
+        (name: "floor", material: "asphalt"),
+        (name: "wall", material: "brick"),
+        (name: "curb", material: "concrete"),
+        (name: "stair_1", material: "concrete"),
+        (name: "stair_2", material: "concrete"),
+        (name: "stair_3", material: "concrete"),
+        (name: "ramp_30", material: "asphalt"),
+        (name: "ramp_60", material: "dirt"),
+        (name: "crawl_roof", material: "metal_sheet"),
+        (name: "jump_box", material: "wood"),
+        (name: "north_edge", material: "concrete"),
+        (name: "south_edge", material: "concrete"),
+        (name: "west_edge", material: "concrete"),
+        (name: "east_edge", material: "concrete"),
+    ],
+)

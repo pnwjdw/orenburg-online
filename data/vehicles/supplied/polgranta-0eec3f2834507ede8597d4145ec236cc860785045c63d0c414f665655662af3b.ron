@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "polgranta",
+            name: "polgranta",
+            handling: (
+                mass_kg: 1726.0,
+                center_of_mass_m: (0.0, 0.4096547, -0.0),
+                wheelbase_m: 2.711,
+                track_m: (1.528, 1.512),
+                wheel_radius_m: 0.33628827,
+                peak_power_kw: 86.95379,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 4,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 170.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 13.923698,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

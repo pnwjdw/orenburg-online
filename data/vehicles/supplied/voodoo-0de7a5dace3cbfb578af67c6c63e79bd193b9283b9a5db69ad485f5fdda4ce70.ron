@@ -1,0 +1,74 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "voodoo",
+            name: "voodoo",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.44735998, -0.0),
+                wheelbase_m: 2.9069998,
+                track_m: (1.52, 1.524),
+                wheel_radius_m: 0.3279785,
+                peak_power_kw: 276.09973,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 220.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.599932,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "voodoo_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "voodoo_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "voodoo_spl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mb201w_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "voodoo_fbmp",
+            vehicles: [
+                "voodoo",
+            ],
+        ),
+        (
+            id: "rbmp_mb201w_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "voodoo_rbmp",
+            vehicles: [
+                "voodoo",
+            ],
+        ),
+        (
+            id: "spl_mb201w_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "voodoo_spl",
+            vehicles: [
+                "voodoo",
+            ],
+        ),
+    ],
+)

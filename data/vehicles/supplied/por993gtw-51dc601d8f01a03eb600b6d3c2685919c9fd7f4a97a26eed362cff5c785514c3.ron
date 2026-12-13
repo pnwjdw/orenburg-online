@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "por993gtw",
+            name: "por993gtw",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.2090155, -0.0),
+                wheelbase_m: 2.5249999,
+                track_m: (1.76, 1.892),
+                wheel_radius_m: 0.34970498,
+                peak_power_kw: 487.23483,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 301.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.873295,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

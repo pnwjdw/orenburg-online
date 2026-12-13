@@ -1,0 +1,41 @@
+// Vehicle damage rules (§8). Speeds are the change of the body's horizontal
+// velocity in one fixed step (m/s); parts and glass are 0..100, the engine
+// 0..1000. A light touch only scratches; there are no explosions.
+(
+    version: 1,
+    // Below this change of speed nothing happens (kerbs, hard braking).
+    min_impact: 1.6,
+    // A dent appears from here; its depth grows with the impact.
+    dent_from: 2.0,
+    dent_depth_per_mps: 0.012,
+    dent_max_depth: 0.22,
+    dent_radius: 0.45,
+    // Strength lost by the parts at the struck face per m/s above min_impact.
+    part_loss_per_mps: 9.0,
+    // Parts below this hang open; at zero they come off.
+    part_hanging: 30.0,
+    // Engine and radiator loss for frontal impacts, per m/s above engine_from.
+    engine_from: 3.0,
+    engine_loss_per_mps: 55.0,
+    radiator_loss_per_mps: 7.0,
+    // Lights break from this impact at their corner.
+    light_break: 4.0,
+    // Glass on the struck side cracks, then breaks.
+    glass_crack: 5.5,
+    glass_break: 9.0,
+    // A side impact this hard bends the suspension and may burst a tyre.
+    bend_from: 7.0,
+    pull_per_mps_mrad: 6.0,
+    pull_max_mrad: 90,
+    tire_burst: 10.0,
+    // Power share below `engine_smoke`, and the stop below `engine_dead`.
+    engine_smoke: 400,
+    engine_dead: 250,
+    // Grip left on a punctured tyre (rides on the rim).
+    punctured_grip: 0.45,
+    // Bullets: engine loss per point of bullet damage in the front third,
+    // glass loss per hit, and a wheel within this distance bursts.
+    bullet_engine_per_damage: 3.5,
+    bullet_glass_loss: 45.0,
+    bullet_wheel_radius: 0.42,
+)

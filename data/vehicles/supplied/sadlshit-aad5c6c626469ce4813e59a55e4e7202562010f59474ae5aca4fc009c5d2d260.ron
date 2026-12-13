@@ -1,0 +1,103 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "sadlshit",
+            name: "sadlshit",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.19706723, -0.0),
+                wheelbase_m: 2.8809998,
+                track_m: (1.782, 1.778),
+                wheel_radius_m: 0.38408634,
+                peak_power_kw: 343.0555,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 325.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.498426,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "sadlshit_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "sadlshit_rbmp",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "sadlshit_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_sadlshit_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "sadlshit_fbmp",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+        (
+            id: "fbmp_sadlshit_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "sadlshit_fbmp",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+        (
+            id: "rbmp_sadlshit_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "sadlshit_rbmp",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+        (
+            id: "rbmp_sadlshit_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "sadlshit_rbmp",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+        (
+            id: "exh_sadlshit_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "sadlshit_exh",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+        (
+            id: "exh_sadlshit_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "sadlshit_exh",
+            vehicles: [
+                "sadlshit",
+            ],
+        ),
+    ],
+)

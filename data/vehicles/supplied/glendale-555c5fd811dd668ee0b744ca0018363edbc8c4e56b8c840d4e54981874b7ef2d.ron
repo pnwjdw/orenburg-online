@@ -1,0 +1,93 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "glendale",
+            name: "glendale",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.42252642, -0.0),
+                wheelbase_m: 3.2707682,
+                track_m: (1.732, 1.751712),
+                wheel_radius_m: 0.38142765,
+                rear_wheel_radius_m: Some(0.38142765),
+                peak_power_kw: 201.51515,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_07ee5ec830af57af71c1b878eedba963",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_07ee5ec830af57af71c1b878eedba963",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_07ee5ec830af57af71c1b878eedba963",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "glendale_exh_bmw30g_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dff_07ee5ec830af57af71c1b878eedba963",
+            vehicles: [
+                "glendale",
+            ],
+        ),
+        (
+            id: "glendale_fbmp_bmw30g_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_07ee5ec830af57af71c1b878eedba963",
+            vehicles: [
+                "glendale",
+            ],
+        ),
+        (
+            id: "glendale_fbmp_bmw30g_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_07ee5ec830af57af71c1b878eedba963",
+            vehicles: [
+                "glendale",
+            ],
+        ),
+        (
+            id: "glendale_rbmp_bmw30g_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_07ee5ec830af57af71c1b878eedba963",
+            vehicles: [
+                "glendale",
+            ],
+        ),
+        (
+            id: "glendale_rbmp_bmw30g_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "dff_07ee5ec830af57af71c1b878eedba963",
+            vehicles: [
+                "glendale",
+            ],
+        ),
+    ],
+)

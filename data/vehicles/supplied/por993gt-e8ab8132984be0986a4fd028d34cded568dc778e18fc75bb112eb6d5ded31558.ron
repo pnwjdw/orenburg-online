@@ -1,0 +1,122 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "por993gt",
+            name: "por993gt",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.21136123, -0.0),
+                wheelbase_m: 2.5035853,
+                track_m: (1.64699, 1.754),
+                wheel_radius_m: 0.3497045,
+                peak_power_kw: 487.23483,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 301.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.873295,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "por993gt_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "por993gt_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "por993gt_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "por993gt_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "por993gt_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_por993gt_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "por993gt_fbmp",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "rbmp_por993gt_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "por993gt_rbmp",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "spl_por993gt_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "por993gt_spl",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "spl_por993gt_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "por993gt_spl",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "spl_por993gt_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "por993gt_spl",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "bnt_por993gt_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "por993gt_bnt",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+        (
+            id: "exh_por993gt_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "por993gt_exh",
+            vehicles: [
+                "por993gt",
+            ],
+        ),
+    ],
+)

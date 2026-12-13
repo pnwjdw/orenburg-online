@@ -1,0 +1,224 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "tomark",
+            name: "tomark",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.27429447, -0.0),
+                wheelbase_m: 2.9569998,
+                track_m: (1.61, 1.65),
+                wheel_radius_m: 0.36737606,
+                peak_power_kw: 324.82324,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "tomark_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "tomark_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "tomark_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "tomark_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "tomark_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "tomark_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_tomark_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "tomark_fbmp",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "fbmp_tomark_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "tomark_fbmp",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "fbmp_tomark_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "tomark_fbmp",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "rbmp_tomark_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "tomark_rbmp",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "rbmp_tomark_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "tomark_rbmp",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "spl_tomark_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "tomark_spl",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "spl_tomark_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "tomark_spl",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "spl_tomark_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "tomark_spl",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "spl_tomark_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "tomark_spl",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "bnt_tomark_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "tomark_bnt",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "bnt_tomark_t3",
+            name: "Накладка капота 3",
+            slot: Hood,
+            fit: "tomark_bnt",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "rf_tomark_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "tomark_rf",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "rf_tomark_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "tomark_rf",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "exh_tomark_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "tomark_exh",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "exh_tomark_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "tomark_exh",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "exh_tomark_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "tomark_exh",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "exh_tomark_t4",
+            name: "Выхлоп 4",
+            slot: Exhaust,
+            fit: "tomark_exh",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+        (
+            id: "exh_tomark_t5",
+            name: "Выхлоп 5",
+            slot: Exhaust,
+            fit: "tomark_exh",
+            vehicles: [
+                "tomark",
+            ],
+        ),
+    ],
+)

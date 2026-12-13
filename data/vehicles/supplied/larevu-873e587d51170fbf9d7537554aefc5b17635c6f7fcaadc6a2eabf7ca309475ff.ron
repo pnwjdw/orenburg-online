@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "larevu",
+            name: "larevu",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.19396739, -0.0),
+                wheelbase_m: 3.057,
+                track_m: (1.8559998, 1.816),
+                wheel_radius_m: 0.386482,
+                peak_power_kw: 395.83334,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 350.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 3.8986356,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

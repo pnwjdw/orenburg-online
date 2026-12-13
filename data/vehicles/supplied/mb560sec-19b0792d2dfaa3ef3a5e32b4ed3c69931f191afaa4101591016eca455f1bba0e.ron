@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mb560sec",
+            name: "mb560sec",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.4575274, -0.0),
+                wheelbase_m: 3.1196928,
+                track_m: (1.636992, 1.6652158),
+                wheel_radius_m: 0.35074797,
+                peak_power_kw: 324.82324,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 295.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

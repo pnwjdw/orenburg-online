@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "moonbeam",
+            name: "moonbeam",
+            handling: (
+                mass_kg: 10000.0,
+                center_of_mass_m: (0.0, 1.1140163, -0.0),
+                wheelbase_m: 6.698,
+                track_m: (2.22, 1.8399999),
+                wheel_radius_m: 0.53599346,
+                peak_power_kw: 659.7222,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 135.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.632643,
+                    braking_distance_m: 43.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

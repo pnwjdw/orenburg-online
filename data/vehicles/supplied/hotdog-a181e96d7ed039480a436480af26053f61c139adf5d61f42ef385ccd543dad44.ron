@@ -1,0 +1,31 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "hotdog",
+            name: "ЛиАЗ-677",
+            handling: (
+                mass_kg: 8363.0,
+                center_of_mass_m: (0.0, 1.6515706, -0.0),
+                wheelbase_m: 5.139141,
+                track_m: (2.1216617, 1.6285908),
+                wheel_radius_m: 0.52457607,
+                rear_wheel_radius_m: Some(0.5225905),
+                peak_power_kw: 132.4,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 2,
+                front_brake_share: 0.52,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 70.0,
+                    measurement_speed_kmh: 56.0,
+                    acceleration_seconds: 32.0,
+                    braking_distance_m: 17.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

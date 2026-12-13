@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "solair",
+            name: "solair",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.34255922, -0.0),
+                wheelbase_m: 2.8859,
+                track_m: (1.632, 1.5990214),
+                wheel_radius_m: 0.35967055,
+                peak_power_kw: 161.21213,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 220.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.137427,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "solair_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "solair_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "solair_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "solair_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_solair_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "solair_fbmp",
+            vehicles: [
+                "solair",
+            ],
+        ),
+        (
+            id: "rbmp_solair_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "solair_rbmp",
+            vehicles: [
+                "solair",
+            ],
+        ),
+        (
+            id: "spl_solair_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "solair_spl",
+            vehicles: [
+                "solair",
+            ],
+        ),
+        (
+            id: "exh_solair_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "solair_exh",
+            vehicles: [
+                "solair",
+            ],
+        ),
+    ],
+)

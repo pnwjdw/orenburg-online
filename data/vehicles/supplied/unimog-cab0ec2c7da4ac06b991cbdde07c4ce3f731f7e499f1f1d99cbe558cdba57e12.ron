@@ -1,0 +1,83 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "unimog",
+            name: "unimog",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.93174624, -0.0),
+                wheelbase_m: 4.0290003,
+                track_m: (1.9799999, 1.9799999),
+                wheel_radius_m: 0.56140757,
+                peak_power_kw: 350.0606,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 120.0,
+                    measurement_speed_kmh: 96.0,
+                    acceleration_seconds: 7.0175443,
+                    braking_distance_m: 37.7856,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "unimog_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "unimog_rbmp",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "unimog_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_unimog_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "unimog_fbmp",
+            vehicles: [
+                "unimog",
+            ],
+        ),
+        (
+            id: "rbmp_unimog_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "unimog_rbmp",
+            vehicles: [
+                "unimog",
+            ],
+        ),
+        (
+            id: "exh_unimog_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "unimog_exh",
+            vehicles: [
+                "unimog",
+            ],
+        ),
+        (
+            id: "exh_unimog_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "unimog_exh",
+            vehicles: [
+                "unimog",
+            ],
+        ),
+    ],
+)

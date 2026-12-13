@@ -1,0 +1,31 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mule",
+            name: "mule",
+            handling: (
+                mass_kg: 8000.0,
+                center_of_mass_m: (0.0, 0.8913859, 0.2),
+                wheelbase_m: 3.2619228,
+                track_m: (1.9762777, 1.9762777),
+                wheel_radius_m: 0.4798559,
+                peak_power_kw: 230.30304,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 4,
+                front_brake_share: 0.34,
+                steering_lock_degrees: 24.0,
+                anti_lock_brakes: true,
+                targets: (
+                    top_speed_kmh: 130.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 24.366472,
+                    braking_distance_m: 44.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

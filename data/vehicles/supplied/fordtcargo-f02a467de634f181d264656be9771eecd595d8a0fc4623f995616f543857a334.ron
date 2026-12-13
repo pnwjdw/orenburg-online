@@ -1,0 +1,74 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "fordtcargo",
+            name: "fordtcargo",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.93982714, -0.0),
+                wheelbase_m: 3.2601843,
+                track_m: (1.816, 1.8166001),
+                wheel_radius_m: 0.38976616,
+                peak_power_kw: 259.85858,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 175.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.137427,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "fordtcargo_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "fordtcargo_rbmp",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "fordtcargo_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_fordtcargo_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "fordtcargo_fbmp",
+            vehicles: [
+                "fordtcargo",
+            ],
+        ),
+        (
+            id: "rbmp_fordtcargo_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "fordtcargo_rbmp",
+            vehicles: [
+                "fordtcargo",
+            ],
+        ),
+        (
+            id: "exh_fordtcargo_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "fordtcargo_exh",
+            vehicles: [
+                "fordtcargo",
+            ],
+        ),
+    ],
+)

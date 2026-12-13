@@ -1,0 +1,71 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mb53cls",
+            name: "mb53cls",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.32588568, -0.0),
+                wheelbase_m: 3.2269998,
+                track_m: (1.6939999, 1.7059999),
+                wheel_radius_m: 0.39987046,
+                peak_power_kw: 237.50002,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "mb53cls_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "mb53cls_rbmp",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mb53cls_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "mb53cls_fbmp",
+            vehicles: [
+                "mb53cls",
+            ],
+        ),
+        (
+            id: "fbmp_mb53cls_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "mb53cls_fbmp",
+            vehicles: [
+                "mb53cls",
+            ],
+        ),
+        (
+            id: "rbmp_mb53cls_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "mb53cls_rbmp",
+            vehicles: [
+                "mb53cls",
+            ],
+        ),
+    ],
+)

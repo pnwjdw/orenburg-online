@@ -1,0 +1,111 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "lrrr460l",
+            name: "lrrr460l",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.6046003, -0.0),
+                wheelbase_m: 3.51388,
+                track_m: (1.8179694, 1.8179684),
+                wheel_radius_m: 0.455423,
+                peak_power_kw: 356.84976,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.8799453,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_flags",
+                    slot: Hood,
+                    fit: "lrrr460larm_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rf_lrrr460larm_t1",
+            name: "Россия",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t2",
+            name: "Украина",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t3",
+            name: "Беларусь",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t4",
+            name: "Казахстан",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t5",
+            name: "Грузия",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t6",
+            name: "Азербайджан",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t7",
+            name: "Армения",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+        (
+            id: "rf_lrrr460larm_t8",
+            name: "Двуглавый орёл",
+            slot: Hood,
+            fit: "lrrr460larm_rf",
+            vehicles: [
+                "lrrr460l",
+            ],
+        ),
+    ],
+)

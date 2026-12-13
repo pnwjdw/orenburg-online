@@ -1,0 +1,71 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "monster",
+            name: "monster",
+            handling: (
+                mass_kg: 10000.0,
+                center_of_mass_m: (0.0, 0.69889414, -0.0),
+                wheelbase_m: 3.714373,
+                track_m: (2.1858819, 2.175508),
+                wheel_radius_m: 0.688794,
+                peak_power_kw: 779.6717,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 170.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.996852,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "monster_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "monster_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rf_monster_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "monster_rf",
+            vehicles: [
+                "monster",
+            ],
+        ),
+        (
+            id: "exh_monster_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "monster_exh",
+            vehicles: [
+                "monster",
+            ],
+        ),
+        (
+            id: "exh_monster_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "monster_exh",
+            vehicles: [
+                "monster",
+            ],
+        ),
+    ],
+)

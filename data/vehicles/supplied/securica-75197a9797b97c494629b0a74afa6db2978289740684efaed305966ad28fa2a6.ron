@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "securica",
+            name: "securica",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.93947905, -0.0),
+                wheelbase_m: 3.2603998,
+                track_m: (1.8172, 1.8172),
+                wheel_radius_m: 0.38976616,
+                peak_power_kw: 144.83902,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 180.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

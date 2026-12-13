@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "monsterb",
+            name: "monsterb",
+            handling: (
+                mass_kg: 5000.0,
+                center_of_mass_m: (0.0, 0.7110247, -0.0),
+                wheelbase_m: 4.5559998,
+                track_m: (1.86, 1.908),
+                wheel_radius_m: 0.472757,
+                peak_power_kw: 659.7222,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 225.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

@@ -1,0 +1,22 @@
+[package]
+name = "oren_chat"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = []
+client = []
+
+[dependencies]
+oren_shared.workspace = true
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+ron.workspace = true
+
+[lints]
+workspace = true

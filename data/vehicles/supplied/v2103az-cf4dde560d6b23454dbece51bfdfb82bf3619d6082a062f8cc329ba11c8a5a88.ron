@@ -1,0 +1,210 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "v2103az",
+            name: "v2103az",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.6714656, -0.0),
+                wheelbase_m: 2.5619998,
+                track_m: (1.468, 1.4839998),
+                wheel_radius_m: 0.30983981,
+                peak_power_kw: 233.46667,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 160.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "v2103az_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "v2103az_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "v2103az_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "v2103az_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "v2103az_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_v2103az_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "v2103az_fbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "fbmp_v2103az_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "v2103az_fbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "fbmp_v2103az_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "v2103az_fbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rbmp_v2103az_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "v2103az_rbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rbmp_v2103az_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "v2103az_rbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rbmp_v2103az_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "v2103az_rbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rbmp_v2103az_t4",
+            name: "Задний бампер 4",
+            slot: RearBumper,
+            fit: "v2103az_rbmp",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "spl_v2103az_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "v2103az_spl",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "spl_v2103az_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "v2103az_spl",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rf_v2103az_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "v2103az_rf",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rf_v2103az_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "v2103az_rf",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rf_v2103az_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "v2103az_rf",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "rf_v2103az_t4",
+            name: "Накладка крыши 4",
+            slot: Roof,
+            fit: "v2103az_rf",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "exh_v2103az_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "v2103az_exh",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "exh_v2103az_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "v2103az_exh",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "exh_v2103az_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "v2103az_exh",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+        (
+            id: "exh_v2103az_t4",
+            name: "Выхлоп 4",
+            slot: Exhaust,
+            fit: "v2103az_exh",
+            vehicles: [
+                "v2103az",
+            ],
+        ),
+    ],
+)

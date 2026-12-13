@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "hotknife",
+            name: "hotknife",
+            handling: (
+                mass_kg: 1400.0,
+                center_of_mass_m: (0.0, 0.53929603, -0.3),
+                wheelbase_m: 3.3262944,
+                track_m: (1.6924567, 2.0),
+                wheel_radius_m: 0.384189,
+                peak_power_kw: 94.04039,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.45,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 200.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.442775,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "lambodiablo",
+            name: "lambodiablo",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.18497844, -0.0),
+                wheelbase_m: 2.9400127,
+                track_m: (1.7039999, 1.83825),
+                wheel_radius_m: 0.3578655,
+                peak_power_kw: 446.63193,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 320.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

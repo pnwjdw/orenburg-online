@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ladanivap",
+            name: "ladanivap",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.7409927, -0.0),
+                wheelbase_m: 2.4759998,
+                track_m: (1.6999999, 1.7199999),
+                wheel_radius_m: 0.40047497,
+                peak_power_kw: 243.61742,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 150.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

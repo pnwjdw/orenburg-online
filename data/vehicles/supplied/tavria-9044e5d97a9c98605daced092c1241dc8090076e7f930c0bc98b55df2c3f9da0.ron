@@ -1,0 +1,138 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "tavria",
+            name: "tavria",
+            handling: (
+                mass_kg: 2085.0,
+                center_of_mass_m: (0.0, 0.22822538, -0.0),
+                wheelbase_m: 2.558,
+                track_m: (1.3239999, 1.37),
+                wheel_radius_m: 0.30205002,
+                peak_power_kw: 160.06061,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 180.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.137427,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "tavria_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "tavria_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "tavria_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "tavria_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "tavria_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_tavria_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "tavria_fbmp",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "fbmp_tavria_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "tavria_fbmp",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "rbmp_tavria_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "tavria_rbmp",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "rbmp_tavria_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "tavria_rbmp",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "spl_tavria_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "tavria_spl",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "spl_tavria_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "tavria_spl",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "bnt_tavria_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "tavria_bnt",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "exh_tavria_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "tavria_exh",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+        (
+            id: "exh_tavria_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "tavria_exh",
+            vehicles: [
+                "tavria",
+            ],
+        ),
+    ],
+)

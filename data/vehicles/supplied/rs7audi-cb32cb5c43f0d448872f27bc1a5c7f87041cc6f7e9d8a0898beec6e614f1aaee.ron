@@ -1,0 +1,76 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "rs7audi",
+            name: "rs7audi",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.26113912, -0.0),
+                wheelbase_m: 3.1039999,
+                track_m: (1.7159998, 1.7139999),
+                wheel_radius_m: 0.37257302,
+                peak_power_kw: 290.2778,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "rs7audi_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "rs7audi_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "rs7audi_spl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_rs7audi_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "rs7audi_fbmp",
+            vehicles: [
+                "rs7audi",
+            ],
+        ),
+        (
+            id: "rbmp_rs7audi_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "rs7audi_rbmp",
+            vehicles: [
+                "rs7audi",
+            ],
+        ),
+        (
+            id: "spl_rs7audi_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "rs7audi_spl",
+            vehicles: [
+                "rs7audi",
+            ],
+        ),
+    ],
+)

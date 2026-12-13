@@ -1,0 +1,124 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mazda3mps",
+            name: "mazda3mps",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.37115493, -0.0),
+                wheelbase_m: 2.8979998,
+                track_m: (1.67, 1.67),
+                wheel_radius_m: 0.351476,
+                peak_power_kw: 184.72223,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 240.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "mazda3mps_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "mazda3mps_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "mazda3mps_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "mazda3mps_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mazda3mps_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "mazda3mps_fbmp",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "fbmp_mazda3mps_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "mazda3mps_fbmp",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "rbmp_mazda3mps_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "mazda3mps_rbmp",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "rbmp_mazda3mps_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "mazda3mps_rbmp",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "spl_mazda3mps_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "mazda3mps_spl",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "spl_mazda3mps_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "mazda3mps_spl",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "exh_mazda3mps_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "mazda3mps_exh",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+        (
+            id: "exh_mazda3mps_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "mazda3mps_exh",
+            vehicles: [
+                "mazda3mps",
+            ],
+        ),
+    ],
+)

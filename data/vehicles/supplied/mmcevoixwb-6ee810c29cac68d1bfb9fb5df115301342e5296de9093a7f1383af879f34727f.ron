@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mmcevoixwb",
+            name: "mmcevoixwb",
+            handling: (
+                mass_kg: 1400.0,
+                center_of_mass_m: (0.0, 0.2724118, -0.0),
+                wheelbase_m: 2.889,
+                track_m: (1.7359998, 1.792),
+                wheel_radius_m: 0.34144852,
+                peak_power_kw: 134.34344,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.52,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 265.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

@@ -1,0 +1,31 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "newsvan",
+            name: "newsvan",
+            handling: (
+                mass_kg: 1900.0,
+                center_of_mass_m: (0.0, 1.3876503, -0.0),
+                wheelbase_m: 3.8033626,
+                track_m: (1.8459998, 1.8467933),
+                wheel_radius_m: 0.35930455,
+                rear_wheel_radius_m: Some(0.3647562),
+                peak_power_kw: 68.37121,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.8,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 160.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 19.49318,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

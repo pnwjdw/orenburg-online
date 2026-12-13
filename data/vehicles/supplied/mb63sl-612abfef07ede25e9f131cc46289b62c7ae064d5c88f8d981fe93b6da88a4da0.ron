@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mb63sl",
+            name: "mb63sl",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.23042801, -0.0),
+                wheelbase_m: 2.974,
+                track_m: (1.79, 1.76),
+                wheel_radius_m: 0.40688717,
+                peak_power_kw: 527.8377,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 305.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.498426,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "mb63sl_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "exh_mb63sl_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "mb63sl_exh",
+            vehicles: [
+                "mb63sl",
+            ],
+        ),
+    ],
+)

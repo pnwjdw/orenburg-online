@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "glecoupe",
+            name: "glecoupe",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.52742815, -0.0),
+                wheelbase_m: 3.226241,
+                track_m: (1.7819676, 1.7929673),
+                wheel_radius_m: 0.4339888,
+                peak_power_kw: 365.42612,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "glecoupe_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "exh_mb63ml_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "glecoupe_exh",
+            vehicles: [
+                "glecoupe",
+            ],
+        ),
+    ],
+)

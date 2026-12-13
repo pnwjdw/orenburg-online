@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "premier",
+            name: "premier",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.43187863, -0.0),
+                wheelbase_m: 4.11499,
+                track_m: (1.3019999, 1.3019999),
+                wheel_radius_m: 0.296147,
+                peak_power_kw: 171.52776,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 170.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.996852,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

@@ -1,0 +1,210 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "m2bmw",
+            name: "m2bmw",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23341624, -0.0),
+                wheelbase_m: 2.9632554,
+                track_m: (1.7057683, 1.7515719),
+                wheel_radius_m: 0.3672073,
+                peak_power_kw: 237.50002,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "m2bmw_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "m2bmw_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "m2bmw_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "m2bmw_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "m2bmw_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_m2bmw_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "m2bmw_fbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "fbmp_m2bmw_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "m2bmw_fbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "fbmp_m2bmw_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "m2bmw_fbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "fbmp_m2bmw_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "m2bmw_fbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "rbmp_m2bmw_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "m2bmw_rbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "rbmp_m2bmw_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "m2bmw_rbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "rbmp_m2bmw_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "m2bmw_rbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "rbmp_m2bmw_t4",
+            name: "Задний бампер 4",
+            slot: RearBumper,
+            fit: "m2bmw_rbmp",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "spl_m2bmw_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "m2bmw_spl",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "spl_m2bmw_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "m2bmw_spl",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "spl_m2bmw_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "m2bmw_spl",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "spl_m2bmw_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "m2bmw_spl",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "bnt_m2bmw_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "m2bmw_bnt",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "exh_m2bmw_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "m2bmw_exh",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "exh_m2bmw_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "m2bmw_exh",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "exh_m2bmw_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "m2bmw_exh",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+        (
+            id: "exh_m2bmw_t4",
+            name: "Выхлоп 4",
+            slot: Exhaust,
+            fit: "m2bmw_exh",
+            vehicles: [
+                "m2bmw",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,66 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "uralwood",
+            name: "uralwood",
+            handling: (
+                mass_kg: 5500.0,
+                center_of_mass_m: (0.0, 1.8245428, -0.0),
+                wheelbase_m: 6.2353544,
+                track_m: (2.071, 1.935),
+                wheel_radius_m: 0.6264757,
+                peak_power_kw: 319.3055,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.4,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 110.0,
+                    measurement_speed_kmh: 88.0,
+                    acceleration_seconds: 9.356726,
+                    braking_distance_m: 31.7504,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "uralwood_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rf_uralwood_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "uralwood_rf",
+            vehicles: [
+                "uralwood",
+            ],
+        ),
+        (
+            id: "rf_uralwood_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "uralwood_rf",
+            vehicles: [
+                "uralwood",
+            ],
+        ),
+        (
+            id: "rf_uralwood_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "uralwood_rf",
+            vehicles: [
+                "uralwood",
+            ],
+        ),
+    ],
+)

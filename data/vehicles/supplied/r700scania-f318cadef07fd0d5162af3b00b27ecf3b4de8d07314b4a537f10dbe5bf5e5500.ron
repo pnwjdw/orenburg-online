@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "r700scania",
+            name: "r700scania",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 1.0332148, -0.0),
+                wheelbase_m: 3.7425,
+                track_m: (2.03, 2.0290003),
+                wheel_radius_m: 0.50074995,
+                peak_power_kw: 501.38892,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 140.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

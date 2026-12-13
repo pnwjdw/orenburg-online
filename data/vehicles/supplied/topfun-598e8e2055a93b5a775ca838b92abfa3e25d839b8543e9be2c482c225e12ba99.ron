@@ -1,0 +1,47 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "topfun",
+            name: "topfun",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.61188865, -0.0),
+                wheelbase_m: 3.516,
+                track_m: (1.834, 1.848),
+                wheel_radius_m: 0.38961208,
+                rear_wheel_radius_m: Some(0.38961208),
+                peak_power_kw: 163.73106,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 200.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.996852,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_92dbdc81bdd2571e9c7257ec0682ace0",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "topfun_exh_mb447wcrg_t1",
+            name: "Грузовой кузов 1",
+            slot: Exhaust,
+            fit: "dff_92dbdc81bdd2571e9c7257ec0682ace0",
+            vehicles: [
+                "topfun",
+            ],
+        ),
+    ],
+)

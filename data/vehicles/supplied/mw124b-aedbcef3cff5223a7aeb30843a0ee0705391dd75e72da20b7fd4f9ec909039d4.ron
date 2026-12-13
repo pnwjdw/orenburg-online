@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mw124b",
+            name: "mw124b",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.493778, -0.0),
+                wheelbase_m: 3.083,
+                track_m: (1.654, 1.634),
+                wheel_radius_m: 0.3626328,
+                peak_power_kw: 284.2203,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

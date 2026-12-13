@@ -1,0 +1,32 @@
+[package]
+name = "oren_sim"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+oren_interact.workspace = true
+avian3d.workspace = true
+oren_characters.workspace = true
+oren_vehicles.workspace = true
+oren_weapons.workspace = true
+oren_mapgen.workspace = true
+bevy_time.workspace = true
+bevy_math.workspace = true
+tracing.workspace = true
+oren_shared.workspace = true
+oren_persist.workspace = true
+oren_net.workspace = true
+oren_env.workspace = true
+oren_chat.workspace = true
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+serde.workspace = true
+ron.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,18 @@
+(
+    version: 1,
+    channels: [
+        (kind: Speech, radius: 20.0, format: "{name}: {text}", gesture: true),
+        (kind: Shout, radius: 80.0, format: "{name} кричит: {text}", gesture: true),
+        (kind: Whisper, radius: 3.0, format: "{name} шепчет: {text}", gesture: true),
+        (kind: Action, radius: 20.0, format: "* {name} {text}", gesture: false),
+        (kind: Description, radius: 20.0, format: "* {text} ({name})", gesture: false),
+        (kind: Attempt, radius: 20.0, format: "* {name} {text} — {result}", gesture: false),
+        (kind: OutOfCharacter, radius: 20.0, format: "(( {name}: {text} ))", gesture: false),
+    ],
+    speech: (minimum_ticks: 60, maximum_ticks: 480, ticks_per_character: 3),
+    rate: (burst: 5, refill_ticks: 60, warning_interval_ticks: 60),
+    try_success: "удачно",
+    try_failure: "неудачно",
+    invalid_message: "Сообщение должно содержать от 1 до 144 символов.",
+    spam_warning: "Слишком часто. Подождите {seconds} с.",
+)

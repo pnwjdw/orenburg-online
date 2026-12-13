@@ -1,0 +1,73 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "nebula",
+            name: "nebula",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.66242075, -0.0),
+                wheelbase_m: 2.955,
+                track_m: (1.73, 1.74),
+                wheel_radius_m: 0.35088295,
+                peak_power_kw: 138.54167,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 202.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.632643,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "nebula",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "nebula_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "nebula",
+            vehicles: [
+                "nebula",
+            ],
+        ),
+        (
+            id: "nebula_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "nebula",
+            vehicles: [
+                "nebula",
+            ],
+        ),
+        (
+            id: "nebula_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "nebula",
+            vehicles: [
+                "nebula",
+            ],
+        ),
+        (
+            id: "nebula_wheel_lr5",
+            name: "Комплект дисков lr5",
+            slot: Wheels,
+            fit: "nebula",
+            vehicles: [
+                "nebula",
+            ],
+        ),
+    ],
+)

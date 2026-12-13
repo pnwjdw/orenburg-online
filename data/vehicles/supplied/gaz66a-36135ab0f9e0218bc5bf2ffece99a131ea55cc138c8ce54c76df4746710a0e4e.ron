@@ -1,0 +1,60 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "gaz66a",
+            name: "gaz66a",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.9706537, -0.0),
+                wheelbase_m: 3.555,
+                track_m: (2.006, 2.006),
+                wheel_radius_m: 0.5612494,
+                peak_power_kw: 242.4899,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 95.0,
+                    measurement_speed_kmh: 76.0,
+                    acceleration_seconds: 6.349207,
+                    braking_distance_m: 24.548,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "gaz66a_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "gaz66a_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rf_gaz66a_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "gaz66a_rf",
+            vehicles: [
+                "gaz66a",
+            ],
+        ),
+        (
+            id: "exh_gaz66a_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "gaz66a_exh",
+            vehicles: [
+                "gaz66a",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,31 @@
+// Initial tire coefficients, to be calibrated by vehicle acceptance tests.
+// Wetness and frozen layers combine authored endpoints with server weather.
+(
+    version: 1,
+    initial_wetness: 0.0,
+    profiles: [
+        (id:"asphalt",exposure:Some(Asphalt),dry:(longitudinal:0.90,lateral:0.90),wet:(longitudinal:0.60,lateral:0.55)),
+        (id:"tile",exposure:Some(Paving),dry:(longitudinal:0.85,lateral:0.85),wet:(longitudinal:0.45,lateral:0.40)),
+        (id:"dirt",exposure:Some(Ground),dry:(longitudinal:0.60,lateral:0.55),wet:(longitudinal:0.40,lateral:0.35)),
+        (id:"gravel",exposure:Some(Ground),dry:(longitudinal:0.55,lateral:0.50),wet:(longitudinal:0.45,lateral:0.40)),
+        (id:"grass",exposure:Some(Ground),dry:(longitudinal:0.55,lateral:0.50),wet:(longitudinal:0.30,lateral:0.25)),
+        (id:"snow",dry:(longitudinal:0.25,lateral:0.22),wet:(longitudinal:0.18,lateral:0.16)),
+        (id:"ice",dry:(longitudinal:0.08,lateral:0.06),wet:(longitudinal:0.05,lateral:0.04)),
+    ],
+    arena_bindings: [
+        (name:"floor",profile:"asphalt"),
+        (name:"wall",profile:"tile"),
+        (name:"curb",profile:"tile"),
+        (name:"stair_1",profile:"tile"),
+        (name:"stair_2",profile:"tile"),
+        (name:"stair_3",profile:"tile"),
+        (name:"ramp_30",profile:"asphalt"),
+        (name:"ramp_60",profile:"dirt"),
+        (name:"crawl_roof",profile:"tile"),
+        (name:"jump_box",profile:"tile"),
+        (name:"north_edge",profile:"tile"),
+        (name:"south_edge",profile:"tile"),
+        (name:"west_edge",profile:"tile"),
+        (name:"east_edge",profile:"tile"),
+    ],
+)

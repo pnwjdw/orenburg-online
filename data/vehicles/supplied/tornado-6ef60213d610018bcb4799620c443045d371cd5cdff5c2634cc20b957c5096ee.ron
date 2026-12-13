@@ -1,0 +1,73 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "tornado",
+            name: "tornado",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.7128436, -0.0),
+                wheelbase_m: 2.771,
+                track_m: (1.4599999, 1.4499999),
+                wheel_radius_m: 0.35176498,
+                peak_power_kw: 235.49683,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 180.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.082679,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "tornado",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "tornado_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "tornado",
+            vehicles: [
+                "tornado",
+            ],
+        ),
+        (
+            id: "tornado_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "tornado",
+            vehicles: [
+                "tornado",
+            ],
+        ),
+        (
+            id: "tornado_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "tornado",
+            vehicles: [
+                "tornado",
+            ],
+        ),
+        (
+            id: "tornado_wheel_lr5",
+            name: "Комплект дисков lr5",
+            slot: Wheels,
+            fit: "tornado",
+            vehicles: [
+                "tornado",
+            ],
+        ),
+    ],
+)

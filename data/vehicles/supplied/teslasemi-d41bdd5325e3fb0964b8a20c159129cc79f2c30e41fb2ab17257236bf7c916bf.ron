@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "teslasemi",
+            name: "teslasemi",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 1.4981012, -0.0),
+                wheelbase_m: 4.8633623,
+                track_m: (1.9463842, 1.5786567),
+                wheel_radius_m: 0.5430574,
+                peak_power_kw: 319.06564,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 190.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

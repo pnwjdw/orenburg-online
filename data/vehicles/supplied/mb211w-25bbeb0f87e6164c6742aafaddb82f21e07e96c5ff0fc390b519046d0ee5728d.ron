@@ -1,0 +1,147 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mb211w",
+            name: "mb211w",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.24653049, -0.0),
+                wheelbase_m: 3.113,
+                track_m: (1.6899999, 1.65),
+                wheel_radius_m: 0.36555028,
+                peak_power_kw: 237.50002,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "mb211w_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "mb211w_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "mb211w_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "mb211w_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "mb211w_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mb211w_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "mb211w_fbmp",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "fbmp_mb211w_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "mb211w_fbmp",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "rbmp_mb211w_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "mb211w_rbmp",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "rbmp_mb211w_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "mb211w_rbmp",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "spl_mb211w_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "mb211w_spl",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "spl_mb211w_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "mb211w_spl",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "spl_mb211w_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "mb211w_spl",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "rf_mb211w_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "mb211w_rf",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "exh_mb211w_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "mb211w_exh",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+        (
+            id: "exh_mb211w_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "mb211w_exh",
+            vehicles: [
+                "mb211w",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,129 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "v2113az",
+            name: "v2113az",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.35360116, -0.0),
+                wheelbase_m: 2.5668507,
+                track_m: (1.4463258, 1.3886992),
+                wheel_radius_m: 0.3098395,
+                peak_power_kw: 233.46667,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 169.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "v2113az_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "v2113az_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "v2113az_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "v2113az_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "v2113az_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_v2113az_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "v2113az_fbmp",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "fbmp_v2113az_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "v2113az_fbmp",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "rbmp_v2113az_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "v2113az_rbmp",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "rbmp_v2113az_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "v2113az_rbmp",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "spl_v2113az_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "v2113az_spl",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "spl_v2113az_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "v2113az_spl",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "bnt_v2113az_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "v2113az_bnt",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+        (
+            id: "rf_v2113az_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "v2113az_rf",
+            vehicles: [
+                "v2113az",
+            ],
+        ),
+    ],
+)

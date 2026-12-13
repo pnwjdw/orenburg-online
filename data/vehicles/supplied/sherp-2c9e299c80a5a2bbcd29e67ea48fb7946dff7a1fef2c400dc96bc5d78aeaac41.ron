@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "sherp",
+            name: "sherp",
+            handling: (
+                mass_kg: 1300.0,
+                center_of_mass_m: (0.0, 0.8630679, -0.0),
+                wheelbase_m: 1.9743873,
+                track_m: (2.066, 2.0655842),
+                wheel_radius_m: 0.7935999,
+                peak_power_kw: 37.424248,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.6,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 60.0,
+                    measurement_speed_kmh: 48.0,
+                    acceleration_seconds: 5.614035,
+                    braking_distance_m: 9.16992,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

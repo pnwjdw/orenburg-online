@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "gaz24kgb",
+            name: "gaz24kgb",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.51923406, -0.0),
+                wheelbase_m: 3.05,
+                track_m: (1.612, 1.618),
+                wheel_radius_m: 0.354226,
+                peak_power_kw: 263.8889,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 260.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

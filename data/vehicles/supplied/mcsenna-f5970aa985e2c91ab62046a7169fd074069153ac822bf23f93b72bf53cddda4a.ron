@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mcsenna",
+            name: "mcsenna",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.1974129, -0.0),
+                wheelbase_m: 2.909,
+                track_m: (1.75, 1.76),
+                wheel_radius_m: 0.380478,
+                peak_power_kw: 382.6389,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 335.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.0330715,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

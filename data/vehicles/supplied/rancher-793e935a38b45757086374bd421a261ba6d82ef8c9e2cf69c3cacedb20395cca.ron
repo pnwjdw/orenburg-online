@@ -1,0 +1,108 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "rancher",
+            name: "rancher",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.680236, -0.0),
+                wheelbase_m: 3.141455,
+                track_m: (1.801311, 1.7894862),
+                wheel_radius_m: 0.46495,
+                peak_power_kw: 251.89392,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 215.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "rancher_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "rancher_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "rancher_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "rancher_bnt",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_rancher_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "rancher_fbmp",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+        (
+            id: "fbmp_rancher_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "rancher_fbmp",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+        (
+            id: "rbmp_rancher_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "rancher_rbmp",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+        (
+            id: "rbmp_rancher_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "rancher_rbmp",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+        (
+            id: "spl_rancher_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "rancher_spl",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+        (
+            id: "bnt_rancher_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "rancher_bnt",
+            vehicles: [
+                "rancher",
+            ],
+        ),
+    ],
+)

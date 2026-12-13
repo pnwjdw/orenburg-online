@@ -1,0 +1,101 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ramsrt",
+            name: "ramsrt",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.76924336, -0.0),
+                wheelbase_m: 3.3734674,
+                track_m: (1.8199099, 1.81991),
+                wheel_radius_m: 0.49364996,
+                peak_power_kw: 263.8889,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "ramsrt_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "ramsrt_rbmp",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "ramsrt_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_ramsrt_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "ramsrt_fbmp",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+        (
+            id: "rbmp_ramsrt_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "ramsrt_rbmp",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+        (
+            id: "rbmp_ramsrt_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "ramsrt_rbmp",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+        (
+            id: "rf_ramsrt_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "ramsrt_rf",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+        (
+            id: "rf_ramsrt_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "ramsrt_rf",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+        (
+            id: "rf_ramsrt_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "ramsrt_rf",
+            vehicles: [
+                "ramsrt",
+            ],
+        ),
+    ],
+)

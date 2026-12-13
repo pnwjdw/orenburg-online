@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "zaz965a",
+            name: "zaz965a",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.45382106, -0.0),
+                wheelbase_m: 2.237,
+                track_m: (1.28, 1.3),
+                wheel_radius_m: 0.27380002,
+                peak_power_kw: 145.52081,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 80.0,
+                    measurement_speed_kmh: 64.0,
+                    acceleration_seconds: 6.683376,
+                    braking_distance_m: 17.407999,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

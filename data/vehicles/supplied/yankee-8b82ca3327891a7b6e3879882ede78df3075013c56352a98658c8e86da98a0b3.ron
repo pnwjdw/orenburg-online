@@ -1,0 +1,103 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "yankee",
+            name: "ГАЗон Next",
+            handling: (
+                mass_kg: 4130.0,
+                center_of_mass_m: (0.0, 1.2307315, -0.0),
+                wheelbase_m: 4.9218845,
+                track_m: (1.9799998, 2.0),
+                wheel_radius_m: 0.49251834,
+                rear_wheel_radius_m: Some(0.4925183),
+                peak_power_kw: 124.2,
+                first_gear_tractive_force_n: Some(18637.04),
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.62,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 110.0,
+                    measurement_speed_kmh: 88.0,
+                    acceleration_seconds: 20.5,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_aca2b4d693b8209914d9467954a5087c",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_aca2b4d693b8209914d9467954a5087c",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_aca2b4d693b8209914d9467954a5087c",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "yankee_exh_gazonnext_t1",
+            name: "Кузов 1",
+            slot: Exhaust,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+        (
+            id: "yankee_exh_gazonnext_t2",
+            name: "Кузов 2",
+            slot: Exhaust,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+        (
+            id: "yankee_rbmp_gazonnext_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+        (
+            id: "yankee_rbmp_gazonnext_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+        (
+            id: "yankee_rf_gazonnext_t1",
+            name: "Обтекатель 1",
+            slot: Roof,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+        (
+            id: "yankee_rf_gazonnext_t2",
+            name: "Обтекатель 2",
+            slot: Roof,
+            fit: "dff_aca2b4d693b8209914d9467954a5087c",
+            vehicles: [
+                "yankee",
+            ],
+        ),
+    ],
+)

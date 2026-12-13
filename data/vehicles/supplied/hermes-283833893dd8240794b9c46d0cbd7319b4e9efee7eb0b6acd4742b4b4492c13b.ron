@@ -1,0 +1,73 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "hermes",
+            name: "hermes",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.39061838, -0.0),
+                wheelbase_m: 3.076,
+                track_m: (1.7059999, 1.6839999),
+                wheel_radius_m: 0.3758745,
+                peak_power_kw: 284.2203,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 32.0,
+                targets: (
+                    top_speed_kmh: 235.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "hermes",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "hermes_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "hermes",
+            vehicles: [
+                "hermes",
+            ],
+        ),
+        (
+            id: "hermes_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "hermes",
+            vehicles: [
+                "hermes",
+            ],
+        ),
+        (
+            id: "hermes_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "hermes",
+            vehicles: [
+                "hermes",
+            ],
+        ),
+        (
+            id: "hermes_wheel_lr5",
+            name: "Комплект дисков lr5",
+            slot: Wheels,
+            fit: "hermes",
+            vehicles: [
+                "hermes",
+            ],
+        ),
+    ],
+)

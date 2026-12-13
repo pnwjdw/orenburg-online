@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mrwhoop",
+            name: "mrwhoop",
+            handling: (
+                mass_kg: 7000.0,
+                center_of_mass_m: (0.0, 1.177496, -0.0),
+                wheelbase_m: 5.2159996,
+                track_m: (2.1, 2.206),
+                wheel_radius_m: 0.42994994,
+                peak_power_kw: 839.64655,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 230.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

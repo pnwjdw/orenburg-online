@@ -1,0 +1,8 @@
+(
+    version: 3,
+    display: (width: 1280, height: 720, mode: Windowed, vsync: true, fps_limit: 0),
+    controls: (look_sensitivity: None, invert_y: None, bindings: None),
+    camera: (fov_degrees: 70.0, first_person_fov_degrees: 85.0),
+    audio: (master: 1.0, effects: 1.0, vehicles: 1.0, ambience: 1.0, interface: 1.0),
+    chat: (font_size: 18.0, scale: 1.0, visible_lines: 10, opacity: 0.72, timestamps: false, fade_enabled: true, fade_delay_seconds: 10.0, fade_duration_seconds: 2.0),
+)

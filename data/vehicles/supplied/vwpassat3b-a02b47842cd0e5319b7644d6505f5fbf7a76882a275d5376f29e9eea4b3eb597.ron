@@ -1,0 +1,154 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "vwpassat3b",
+            name: "vwpassat3b",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.47780085, -0.0),
+                wheelbase_m: 2.973693,
+                track_m: (1.5289116, 1.5388119),
+                wheel_radius_m: 0.34757796,
+                peak_power_kw: 151.13637,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 210.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "vwpassat3b",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "vwpassat3b_wheel_cust10",
+            name: "Комплект дисков cust10",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust13",
+            name: "Комплект дисков cust13",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust15",
+            name: "Комплект дисков cust15",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust16",
+            name: "Комплект дисков cust16",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust18",
+            name: "Комплект дисков cust18",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust24",
+            name: "Комплект дисков cust24",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_cust26",
+            name: "Комплект дисков cust26",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+        (
+            id: "vwpassat3b_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "vwpassat3b",
+            vehicles: [
+                "vwpassat3b",
+            ],
+        ),
+    ],
+)

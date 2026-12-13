@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "polx5m",
+            name: "polx5m",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.5733626, -0.0),
+                wheelbase_m: 3.2507455,
+                track_m: (1.7139999, 1.73398),
+                wheel_radius_m: 0.44279143,
+                peak_power_kw: 398.83206,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 290.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.1557407,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

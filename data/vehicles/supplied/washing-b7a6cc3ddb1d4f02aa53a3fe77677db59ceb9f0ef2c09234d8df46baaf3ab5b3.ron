@@ -1,0 +1,97 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "washing",
+            name: "washing",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.42978948, -0.0),
+                wheelbase_m: 2.9225,
+                track_m: (1.6100004, 1.5899999),
+                wheel_radius_m: 0.34258384,
+                peak_power_kw: 138.54167,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 208.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.632643,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "washing_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "washing_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "washing_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "washing_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_washing_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "washing_fbmp",
+            vehicles: [
+                "washing",
+            ],
+        ),
+        (
+            id: "rbmp_washing_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "washing_rbmp",
+            vehicles: [
+                "washing",
+            ],
+        ),
+        (
+            id: "rbmp_washing_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "washing_rbmp",
+            vehicles: [
+                "washing",
+            ],
+        ),
+        (
+            id: "spl_washing_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "washing_spl",
+            vehicles: [
+                "washing",
+            ],
+        ),
+        (
+            id: "rf_washing_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "washing_rf",
+            vehicles: [
+                "washing",
+            ],
+        ),
+    ],
+)

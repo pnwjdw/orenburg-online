@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "x5f15x",
+            name: "x5f15x",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.5199009, -0.0),
+                wheelbase_m: 3.218,
+                track_m: (1.766, 1.79),
+                wheel_radius_m: 0.430151,
+                peak_power_kw: 377.84094,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "x5f15x_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "x5f15x_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "x5f15x_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "x5f15x_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_x5f15x_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "x5f15x_fbmp",
+            vehicles: [
+                "x5f15x",
+            ],
+        ),
+        (
+            id: "rbmp_x5f15x_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "x5f15x_rbmp",
+            vehicles: [
+                "x5f15x",
+            ],
+        ),
+        (
+            id: "spl_x5f15x_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "x5f15x_spl",
+            vehicles: [
+                "x5f15x",
+            ],
+        ),
+        (
+            id: "exh_x5f15x_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "x5f15x_exh",
+            vehicles: [
+                "x5f15x",
+            ],
+        ),
+    ],
+)

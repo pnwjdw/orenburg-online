@@ -1,0 +1,6 @@
+(
+    version: 1,
+    look_sensitivity: 0.0025,
+    invert_y: false,
+    pitch_limit: 1.55,
+)

@@ -1,0 +1,62 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "porsche918s",
+            name: "porsche918s",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.19161141, -0.0),
+                wheelbase_m: 3.001,
+                track_m: (1.774, 1.744),
+                wheel_radius_m: 0.39375848,
+                peak_power_kw: 369.44446,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 345.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.1771097,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "porsche918s_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "porsche918s_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rf_porsche918s_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "porsche918s_rf",
+            vehicles: [
+                "porsche918s",
+            ],
+        ),
+        (
+            id: "exh_porsche918s_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "porsche918s_exh",
+            vehicles: [
+                "porsche918s",
+            ],
+        ),
+    ],
+)

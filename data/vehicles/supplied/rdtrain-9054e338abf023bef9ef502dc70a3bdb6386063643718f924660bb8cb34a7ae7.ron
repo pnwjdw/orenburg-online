@@ -1,0 +1,102 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "rdtrain",
+            name: "rdtrain",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.88024265, -0.0),
+                wheelbase_m: 7.5547495,
+                track_m: (2.1692998, 2.289),
+                wheel_radius_m: 0.5326526,
+                rear_wheel_radius_m: Some(0.53265333),
+                peak_power_kw: 501.38892,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 160.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "rdtrain_exh_peter389b_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+        (
+            id: "rdtrain_exh_peter389b_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+        (
+            id: "rdtrain_fbmp_peter389b_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+        (
+            id: "rdtrain_fbmp_peter389b_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+        (
+            id: "rdtrain_rf_peter389b_t1",
+            name: "Козырёк 1",
+            slot: Roof,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+        (
+            id: "rdtrain_rf_peter389b_t2",
+            name: "Козырёк 2",
+            slot: Roof,
+            fit: "dff_ef79b76b1f2d4e39d3920e9738afe344",
+            vehicles: [
+                "rdtrain",
+            ],
+        ),
+    ],
+)

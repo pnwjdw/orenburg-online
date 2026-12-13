@@ -1,0 +1,75 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "slamvan",
+            name: "slamvan",
+            handling: (
+                mass_kg: 1400.0,
+                center_of_mass_m: (0.0, 0.27516162, -0.0),
+                wheelbase_m: 2.8817778,
+                track_m: (1.674, 1.6797738),
+                wheel_radius_m: 0.35943446,
+                peak_power_kw: 134.34344,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.52,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 265.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "slamvan",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "slamvan_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "slamvan",
+            vehicles: [
+                "slamvan",
+            ],
+        ),
+        (
+            id: "slamvan_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "slamvan",
+            vehicles: [
+                "slamvan",
+            ],
+        ),
+        (
+            id: "slamvan_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "slamvan",
+            vehicles: [
+                "slamvan",
+            ],
+        ),
+        (
+            id: "slamvan_wheel_lr5",
+            name: "Комплект дисков lr5",
+            slot: Wheels,
+            fit: "slamvan",
+            vehicles: [
+                "slamvan",
+            ],
+        ),
+    ],
+)

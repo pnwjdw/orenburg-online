@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "zilb",
+            name: "zilb",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.54686, -0.0),
+                wheelbase_m: 5.375357,
+                track_m: (2.086362, 1.94),
+                wheel_radius_m: 0.5688977,
+                peak_power_kw: 306.30304,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 100.0,
+                    measurement_speed_kmh: 80.0,
+                    acceleration_seconds: 5.5694795,
+                    braking_distance_m: 27.200003,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

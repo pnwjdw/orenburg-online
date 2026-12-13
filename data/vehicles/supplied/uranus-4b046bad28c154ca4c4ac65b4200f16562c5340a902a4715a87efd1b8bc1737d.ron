@@ -1,0 +1,127 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "uranus",
+            name: "BMW M2",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23180349, -0.0),
+                wheelbase_m: 3.089,
+                track_m: (1.71, 1.724),
+                wheel_radius_m: 0.38208053,
+                rear_wheel_radius_m: Some(0.38208053),
+                peak_power_kw: 237.50002,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                stability_control: true,
+                stability_control_switchable: true,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "uranus_exh_bmw82f_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_exh_bmw82f_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_fbmp_bmw82f_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_fbmp_bmw82f_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_rbmp_bmw82f_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_rbmp_bmw82f_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_spl_bmw82f_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+        (
+            id: "uranus_spl_bmw82f_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "dff_8d5ab8775c62bb7921878dd60d24389a",
+            vehicles: [
+                "uranus",
+            ],
+        ),
+    ],
+)

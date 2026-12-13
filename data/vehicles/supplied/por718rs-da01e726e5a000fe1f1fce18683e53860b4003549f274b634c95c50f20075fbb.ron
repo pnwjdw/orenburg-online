@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "por718rs",
+            name: "por718rs",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.21113542, -0.0),
+                wheelbase_m: 2.72,
+                track_m: (1.65, 1.66),
+                wheel_radius_m: 0.375724,
+                peak_power_kw: 487.23483,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 308.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.873295,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "por718rs_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "exh_por718rs_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "por718rs_exh",
+            vehicles: [
+                "por718rs",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,19 @@
+[package]
+name = "oren_server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+oren_sim.workspace = true
+oren_net.workspace = true
+oren_shared.workspace = true
+oren_persist.workspace = true
+
+serde_json.workspace = true
+ctrlc.workspace = true
+
+[lints]
+workspace = true

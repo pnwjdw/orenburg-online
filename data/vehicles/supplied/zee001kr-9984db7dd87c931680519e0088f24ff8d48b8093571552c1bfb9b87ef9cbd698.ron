@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "zee001kr",
+            name: "zee001kr",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.4512968, -0.0),
+                wheelbase_m: 3.3,
+                track_m: (1.8279998, 1.8219999),
+                wheel_radius_m: 0.42319998,
+                peak_power_kw: 211.11111,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 230.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "zee001kr_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "zee001kr_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "zee001kr_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "zee001kr_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_zee001kr_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "zee001kr_fbmp",
+            vehicles: [
+                "zee001kr",
+            ],
+        ),
+        (
+            id: "rbmp_zee001kr_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "zee001kr_rbmp",
+            vehicles: [
+                "zee001kr",
+            ],
+        ),
+        (
+            id: "spl_zee001kr_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "zee001kr_spl",
+            vehicles: [
+                "zee001kr",
+            ],
+        ),
+        (
+            id: "exh_zee001kr_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "zee001kr_exh",
+            vehicles: [
+                "zee001kr",
+            ],
+        ),
+    ],
+)

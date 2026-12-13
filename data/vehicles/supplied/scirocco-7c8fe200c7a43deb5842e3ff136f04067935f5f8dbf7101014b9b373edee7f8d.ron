@@ -1,0 +1,160 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "scirocco",
+            name: "scirocco",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23040359, -0.0),
+                wheelbase_m: 2.852,
+                track_m: (1.6899999, 1.6819999),
+                wheel_radius_m: 0.36590695,
+                peak_power_kw: 211.11111,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 240.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "scirocco_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "scirocco_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "scirocco_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "scirocco_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_scirocco_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "scirocco_fbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "fbmp_scirocco_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "scirocco_fbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "fbmp_scirocco_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "scirocco_fbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "rbmp_scirocco_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "scirocco_rbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "rbmp_scirocco_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "scirocco_rbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "rbmp_scirocco_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "scirocco_rbmp",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "spl_scirocco_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "scirocco_spl",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "spl_scirocco_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "scirocco_spl",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "spl_scirocco_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "scirocco_spl",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "exh_scirocco_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "scirocco_exh",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "exh_scirocco_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "scirocco_exh",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+        (
+            id: "exh_scirocco_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "scirocco_exh",
+            vehicles: [
+                "scirocco",
+            ],
+        ),
+    ],
+)

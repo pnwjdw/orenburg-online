@@ -1,0 +1,19 @@
+(
+    version: 1,
+    boxes: [
+        (name:"floor",size:(128.0,1.0,128.0),position:(0.0,-0.5,0.0),rotation_degrees:(0.0,0.0,0.0),color:(0.27,0.27,0.26)),
+        (name:"wall",size:(8.0,3.0,0.15),position:(0.0,1.5,-10.0),rotation_degrees:(0.0,0.0,0.0),color:(0.62,0.24,0.18)),
+        (name:"curb",size:(3.0,0.25,4.0),position:(6.0,0.125,-6.0),rotation_degrees:(0.0,0.0,0.0),color:(0.60,0.59,0.56)),
+        (name:"stair_1",size:(3.0,0.35,1.0),position:(10.0,0.175,-3.0),rotation_degrees:(0.0,0.0,0.0),color:(0.56,0.56,0.54)),
+        (name:"stair_2",size:(3.0,0.70,1.0),position:(10.0,0.35,-4.0),rotation_degrees:(0.0,0.0,0.0),color:(0.56,0.56,0.54)),
+        (name:"stair_3",size:(3.0,1.05,1.0),position:(10.0,0.525,-5.0),rotation_degrees:(0.0,0.0,0.0),color:(0.56,0.56,0.54)),
+        (name:"ramp_30",size:(4.0,0.3,8.0),position:(-7.0,2.0,-6.0),rotation_degrees:(30.0,0.0,0.0),color:(0.30,0.33,0.30)),
+        (name:"ramp_60",size:(4.0,0.3,8.0),position:(-14.0,3.4641,-6.0),rotation_degrees:(60.0,0.0,0.0),color:(0.40,0.28,0.20)),
+        (name:"crawl_roof",size:(4.0,0.2,4.0),position:(6.0,1.4,1.0),rotation_degrees:(0.0,0.0,0.0),color:(0.48,0.50,0.52)),
+        (name:"jump_box",size:(3.0,0.8,3.0),position:(-6.0,0.4,3.0),rotation_degrees:(0.0,0.0,0.0),color:(0.66,0.54,0.38)),
+        (name:"north_edge",size:(128.0,2.0,0.3),position:(0.0,1.0,-63.8),rotation_degrees:(0.0,0.0,0.0),color:(0.52,0.52,0.50)),
+        (name:"south_edge",size:(128.0,2.0,0.3),position:(0.0,1.0,63.8),rotation_degrees:(0.0,0.0,0.0),color:(0.52,0.52,0.50)),
+        (name:"west_edge",size:(0.3,2.0,128.0),position:(-63.8,1.0,0.0),rotation_degrees:(0.0,0.0,0.0),color:(0.52,0.52,0.50)),
+        (name:"east_edge",size:(0.3,2.0,128.0),position:(63.8,1.0,0.0),rotation_degrees:(0.0,0.0,0.0),color:(0.52,0.52,0.50)),
+    ],
+)

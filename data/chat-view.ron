@@ -1,0 +1,15 @@
+(
+    version: 1,
+    channels: [
+        (kind: System, color: (255, 211, 111)),
+        (kind: Speech, color: (242, 244, 247)),
+        (kind: Shout, color: (255, 239, 196)),
+        (kind: Whisper, color: (181, 188, 201)),
+        (kind: Action, color: (196, 163, 255)),
+        (kind: Description, color: (196, 163, 255)),
+        (kind: Attempt, color: (196, 163, 255)),
+        (kind: OutOfCharacter, color: (147, 205, 255)),
+    ],
+    command_success: (129, 222, 166),
+    command_failure: (255, 145, 134),
+)

@@ -1,0 +1,120 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "tampa",
+            name: "tampa",
+            handling: (
+                mass_kg: 1385.0,
+                center_of_mass_m: (0.0, 0.23041019, -0.0),
+                wheelbase_m: 2.368,
+                track_m: (1.52, 1.4599999),
+                wheel_radius_m: 0.27041698,
+                peak_power_kw: 89.311516,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 120.0,
+                    measurement_speed_kmh: 96.0,
+                    acceleration_seconds: 10.0250635,
+                    braking_distance_m: 39.168,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "tampa_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "tampa_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "tampa_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "tampa_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "tampa_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_tampa_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "tampa_fbmp",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "rbmp_tampa_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "tampa_rbmp",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "spl_tampa_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "tampa_spl",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "spl_tampa_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "tampa_spl",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "bnt_tampa_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "tampa_bnt",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "exh_tampa_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "tampa_exh",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+        (
+            id: "exh_tampa_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "tampa_exh",
+            vehicles: [
+                "tampa",
+            ],
+        ),
+    ],
+)

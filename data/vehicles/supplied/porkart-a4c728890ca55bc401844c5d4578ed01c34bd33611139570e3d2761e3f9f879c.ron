@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "porkart",
+            name: "porkart",
+            handling: (
+                mass_kg: 1000.0,
+                center_of_mass_m: (0.0, 0.12320715, -0.0),
+                wheelbase_m: 1.4388322,
+                track_m: (0.89232594, 0.976186),
+                wheel_radius_m: 0.201014,
+                peak_power_kw: 34.545452,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 90.0,
+                    measurement_speed_kmh: 72.0,
+                    acceleration_seconds: 10.526316,
+                    braking_distance_m: 21.2544,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

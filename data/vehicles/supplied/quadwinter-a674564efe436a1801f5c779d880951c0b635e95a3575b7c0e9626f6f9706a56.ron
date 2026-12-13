@@ -1,0 +1,33 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "quadwinter",
+            name: "Зимний квадроцикл",
+            handling: (
+                mass_kg: 400.0,
+                center_of_mass_m: (0.0, 0.21054645, -0.0),
+                wheelbase_m: 1.228,
+                track_m: (1.176, 1.134),
+                wheel_radius_m: 0.27634388,
+                rear_wheel_radius_m: Some(0.27634388),
+                peak_power_kw: 10.0,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 4,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 50.0,
+                    measurement_speed_kmh: 40.0,
+                    acceleration_seconds: 5.847954,
+                    braking_distance_m: 6.7200003,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

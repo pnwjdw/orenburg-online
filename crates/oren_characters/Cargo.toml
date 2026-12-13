@@ -1,0 +1,28 @@
+[package]
+name = "oren_characters"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = []
+client = ["dep:bevy", "dep:serde_json", "dep:sha2"]
+
+[dependencies]
+serde_json = { workspace = true, optional = true }
+sha2 = { workspace = true, optional = true }
+bevy = { workspace = true, optional = true }
+avian3d.workspace = true
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+bevy_math.workspace = true
+bevy_time.workspace = true
+oren_shared.workspace = true
+serde.workspace = true
+ron.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

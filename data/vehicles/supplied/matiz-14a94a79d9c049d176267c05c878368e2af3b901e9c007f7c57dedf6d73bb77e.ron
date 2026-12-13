@@ -1,0 +1,88 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "matiz",
+            name: "matiz",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.56137145, -0.0),
+                wheelbase_m: 2.4434233,
+                track_m: (1.3019999, 1.3166997),
+                wheel_radius_m: 0.29614717,
+                peak_power_kw: 145.1389,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 150.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.632643,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "matiz_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "matiz_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "matiz_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "matiz_bnt",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_matiz_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "matiz_fbmp",
+            vehicles: [
+                "matiz",
+            ],
+        ),
+        (
+            id: "rbmp_matiz_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "matiz_rbmp",
+            vehicles: [
+                "matiz",
+            ],
+        ),
+        (
+            id: "spl_matiz_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "matiz_spl",
+            vehicles: [
+                "matiz",
+            ],
+        ),
+        (
+            id: "bnt_matiz_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "matiz_bnt",
+            vehicles: [
+                "matiz",
+            ],
+        ),
+    ],
+)

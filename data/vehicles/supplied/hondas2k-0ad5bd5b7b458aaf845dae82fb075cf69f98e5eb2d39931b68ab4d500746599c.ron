@@ -1,0 +1,196 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "hondas2k",
+            name: "hondas2k",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.22596815, -0.0),
+                wheelbase_m: 2.638,
+                track_m: (1.54, 1.618),
+                wheel_radius_m: 0.358711,
+                peak_power_kw: 389.78787,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.091618,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "hondas2k_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "hondas2k_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "hondas2k_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "hondas2k_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_hondas2k_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "hondas2k_fbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "fbmp_hondas2k_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "hondas2k_fbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "fbmp_hondas2k_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "hondas2k_fbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "fbmp_hondas2k_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "hondas2k_fbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "rbmp_hondas2k_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "hondas2k_rbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "rbmp_hondas2k_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "hondas2k_rbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "rbmp_hondas2k_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "hondas2k_rbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "rbmp_hondas2k_t4",
+            name: "Задний бампер 4",
+            slot: RearBumper,
+            fit: "hondas2k_rbmp",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "spl_hondas2k_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "hondas2k_spl",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "spl_hondas2k_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "hondas2k_spl",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "spl_hondas2k_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "hondas2k_spl",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "spl_hondas2k_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "hondas2k_spl",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "exh_hondas2k_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "hondas2k_exh",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "exh_hondas2k_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "hondas2k_exh",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "exh_hondas2k_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "hondas2k_exh",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+        (
+            id: "exh_hondas2k_t4",
+            name: "Выхлоп 4",
+            slot: Exhaust,
+            fit: "hondas2k_exh",
+            vehicles: [
+                "hondas2k",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "quadravtech",
+            name: "quadravtech",
+            handling: (
+                mass_kg: 1800.0,
+                center_of_mass_m: (0.0, 0.4056844, -0.0),
+                wheelbase_m: 2.944,
+                track_m: (1.868, 2.1839998),
+                wheel_radius_m: 0.3758254,
+                peak_power_kw: 302.27274,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.48,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 350.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.1771097,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

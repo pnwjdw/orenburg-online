@@ -1,0 +1,77 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "turismo",
+            name: "turismo",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.20371003, -0.0),
+                wheelbase_m: 2.921,
+                track_m: (1.83, 1.76),
+                wheel_radius_m: 0.38960865,
+                rear_wheel_radius_m: Some(0.39959863),
+                peak_power_kw: 369.44446,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 330.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.1771097,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_478994631125d5e24a6cf0003f059eb7",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_478994631125d5e24a6cf0003f059eb7",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_478994631125d5e24a6cf0003f059eb7",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "turismo_exh_ferra488gtb_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dff_478994631125d5e24a6cf0003f059eb7",
+            vehicles: [
+                "turismo",
+            ],
+        ),
+        (
+            id: "turismo_fbmp_ferra488gtb_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_478994631125d5e24a6cf0003f059eb7",
+            vehicles: [
+                "turismo",
+            ],
+        ),
+        (
+            id: "turismo_rbmp_ferra488gtb_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_478994631125d5e24a6cf0003f059eb7",
+            vehicles: [
+                "turismo",
+            ],
+        ),
+    ],
+)

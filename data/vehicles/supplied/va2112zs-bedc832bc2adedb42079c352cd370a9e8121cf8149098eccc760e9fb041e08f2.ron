@@ -1,0 +1,88 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "va2112zs",
+            name: "va2112zs",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.37029076, -0.0),
+                wheelbase_m: 2.7366867,
+                track_m: (1.5231913, 1.510738),
+                wheel_radius_m: 0.32246545,
+                peak_power_kw: 233.46667,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 180.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "va2112zs_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "va2112zs_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "va2112zs_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "va2112zs_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_va2112zs_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "va2112zs_fbmp",
+            vehicles: [
+                "va2112zs",
+            ],
+        ),
+        (
+            id: "rbmp_va2112zs_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "va2112zs_rbmp",
+            vehicles: [
+                "va2112zs",
+            ],
+        ),
+        (
+            id: "spl_va2112zs_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "va2112zs_spl",
+            vehicles: [
+                "va2112zs",
+            ],
+        ),
+        (
+            id: "exh_va2112zs_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "va2112zs_exh",
+            vehicles: [
+                "va2112zs",
+            ],
+        ),
+    ],
+)

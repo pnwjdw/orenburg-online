@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "newcar230",
+            name: "newcar230",
+            handling: (
+                mass_kg: 1300.0,
+                center_of_mass_m: (0.0, 0.24869856, -0.3),
+                wheelbase_m: 2.0198107,
+                track_m: (1.3834563, 1.3843831),
+                wheel_radius_m: 0.27840632,
+                peak_power_kw: 46.7803,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 4,
+                front_brake_share: 0.8,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 130.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 19.49318,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

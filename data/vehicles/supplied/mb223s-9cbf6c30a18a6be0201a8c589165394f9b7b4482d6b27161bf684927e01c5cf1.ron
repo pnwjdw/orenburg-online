@@ -1,0 +1,144 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mb223s",
+            name: "mb223s",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.36358896, -0.0),
+                wheelbase_m: 3.547,
+                track_m: (1.784, 1.808),
+                wheel_radius_m: 0.411617,
+                peak_power_kw: 365.42612,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "mb223s_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "mb223s_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "mb223s_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "mb223s_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mb223s_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "mb223s_fbmp",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "fbmp_mb223s_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "mb223s_fbmp",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "fbmp_mb223s_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "mb223s_fbmp",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "rbmp_mb223s_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "mb223s_rbmp",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "rbmp_mb223s_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "mb223s_rbmp",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "spl_mb223s_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "mb223s_spl",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "spl_mb223s_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "mb223s_spl",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "spl_mb223s_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "mb223s_spl",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "rf_mb223s_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "mb223s_rf",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+        (
+            id: "rf_mb223s_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "mb223s_rf",
+            vehicles: [
+                "mb223s",
+            ],
+        ),
+    ],
+)

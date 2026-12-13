@@ -1,0 +1,106 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "stratum",
+            name: "stratum",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.35340136, -0.0),
+                wheelbase_m: 2.5668507,
+                track_m: (1.4463258, 1.3886992),
+                wheel_radius_m: 0.3098395,
+                peak_power_kw: 233.46667,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 169.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "stratum_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "stratum_rbmp",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "stratum_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "stratum_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_stratum_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "stratum_fbmp",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+        (
+            id: "fbmp_stratum_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "stratum_fbmp",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+        (
+            id: "rbmp_stratum_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "stratum_rbmp",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+        (
+            id: "rbmp_stratum_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "stratum_rbmp",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+        (
+            id: "bnt_stratum_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "stratum_bnt",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+        (
+            id: "rf_stratum_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "stratum_rf",
+            vehicles: [
+                "stratum",
+            ],
+        ),
+    ],
+)

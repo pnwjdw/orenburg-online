@@ -1,0 +1,31 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mbsprinter",
+            name: "mbsprinter",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 1.0216206, -0.0),
+                wheelbase_m: 3.8025,
+                track_m: (1.73, 1.7440002),
+                wheel_radius_m: 0.35930455,
+                rear_wheel_radius_m: Some(0.3647562),
+                peak_power_kw: 259.85858,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 170.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.137427,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

@@ -1,0 +1,188 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "merit",
+            name: "merit",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.27752075, -0.0),
+                wheelbase_m: 3.1149998,
+                track_m: (1.652, 1.634),
+                wheel_radius_m: 0.3706288,
+                peak_power_kw: 308.58203,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.694676,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "merit_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "merit_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "merit_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "merit_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "merit_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "merit_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_merit_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "merit_fbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "fbmp_merit_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "merit_fbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "fbmp_merit_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "merit_fbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "fbmp_merit_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "merit_fbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "rbmp_merit_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "merit_rbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "rbmp_merit_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "merit_rbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "rbmp_merit_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "merit_rbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "rbmp_merit_t4",
+            name: "Задний бампер 4",
+            slot: RearBumper,
+            fit: "merit_rbmp",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "spl_merit_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "merit_spl",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "spl_merit_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "merit_spl",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "spl_merit_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "merit_spl",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "bnt_merit_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "merit_bnt",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "rf_merit_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "merit_rf",
+            vehicles: [
+                "merit",
+            ],
+        ),
+        (
+            id: "exh_merit_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "merit_exh",
+            vehicles: [
+                "merit",
+            ],
+        ),
+    ],
+)

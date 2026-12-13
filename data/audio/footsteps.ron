@@ -1,0 +1,18 @@
+// Synthetic contacts, no recorded or third-party samples.
+(
+    version: 1,
+    profiles: [
+        (surface: asphalt,  seconds: 0.153, strike_hz: 96.0, decay_per_second: 29.0, strike: 0.49, grit: 0.31, hiss: 0.06),
+        (surface: tile,     seconds: 0.152, strike_hz: 173.0, decay_per_second: 41.0, strike: 0.53, grit: 0.18, hiss: 0.10),
+        (surface: dirt,     seconds: 0.184, strike_hz: 71.0, decay_per_second: 24.0, strike: 0.31, grit: 0.44, hiss: 0.08),
+        (surface: gravel,   seconds: 0.235, strike_hz: 118.0, decay_per_second: 18.0, strike: 0.23, grit: 0.41, hiss: 0.22),
+        (surface: grass,    seconds: 0.211, strike_hz: 52.0, decay_per_second: 23.0, strike: 0.23, grit: 0.34, hiss: 0.18),
+        (surface: sand,     seconds: 0.226, strike_hz: 62.0, decay_per_second: 20.0, strike: 0.19, grit: 0.44, hiss: 0.27),
+        (surface: mud,      seconds: 0.285, strike_hz: 48.0, decay_per_second: 15.0, strike: 0.36, grit: 0.30, hiss: 0.08),
+        (surface: concrete, seconds: 0.167, strike_hz: 132.0, decay_per_second: 34.0, strike: 0.50, grit: 0.19, hiss: 0.14),
+        (surface: metal,    seconds: 0.318, strike_hz: 430.0, decay_per_second: 15.0, strike: 0.46, grit: 0.12, hiss: 0.25),
+        (surface: snow,     seconds: 0.242, strike_hz: 63.0, decay_per_second: 16.0, strike: 0.17, grit: 0.36, hiss: 0.20),
+        (surface: ice,      seconds: 0.223, strike_hz: 221.0, decay_per_second: 25.0, strike: 0.27, grit: 0.27, hiss: 0.23),
+        (surface: water,    seconds: 0.330, strike_hz: 53.0, decay_per_second: 13.0, strike: 0.34, grit: 0.26, hiss: 0.24),
+    ],
+)

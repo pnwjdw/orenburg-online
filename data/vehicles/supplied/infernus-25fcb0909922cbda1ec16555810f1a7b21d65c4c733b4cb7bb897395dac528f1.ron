@@ -1,0 +1,62 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "infernus",
+            name: "infernus",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.46051922, -0.0),
+                wheelbase_m: 2.889,
+                track_m: (1.62, 1.638),
+                wheel_radius_m: 0.35038498,
+                peak_power_kw: 324.82324,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.8,
+                steering_lock_degrees: 38.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "infernus_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "infernus_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "bnt_mmcevoix_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "infernus_bnt",
+            vehicles: [
+                "infernus",
+            ],
+        ),
+        (
+            id: "rf_mmcevoix_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "infernus_rf",
+            vehicles: [
+                "infernus",
+            ],
+        ),
+    ],
+)

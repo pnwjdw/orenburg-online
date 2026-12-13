@@ -1,0 +1,73 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "tahoma",
+            name: "tahoma",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.4689939, -0.0),
+                wheelbase_m: 2.842042,
+                track_m: (1.558, 1.5320444),
+                wheel_radius_m: 0.336267,
+                peak_power_kw: 233.46667,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 190.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "tahoma",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "tahoma_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "tahoma",
+            vehicles: [
+                "tahoma",
+            ],
+        ),
+        (
+            id: "tahoma_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "tahoma",
+            vehicles: [
+                "tahoma",
+            ],
+        ),
+        (
+            id: "tahoma_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "tahoma",
+            vehicles: [
+                "tahoma",
+            ],
+        ),
+        (
+            id: "tahoma_wheel_lr5",
+            name: "Комплект дисков lr5",
+            slot: Wheels,
+            fit: "tahoma",
+            vehicles: [
+                "tahoma",
+            ],
+        ),
+    ],
+)

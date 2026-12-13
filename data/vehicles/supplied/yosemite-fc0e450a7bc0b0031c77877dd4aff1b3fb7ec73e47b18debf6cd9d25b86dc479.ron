@@ -1,0 +1,77 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "yosemite",
+            name: "yosemite",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.7851677, -0.0),
+                wheelbase_m: 3.12,
+                track_m: (1.88, 1.888),
+                wheel_radius_m: 0.45102793,
+                rear_wheel_radius_m: Some(0.45102793),
+                peak_power_kw: 235.10101,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 165.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.442775,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "yosemite_fbmp_uazpatriot_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+            vehicles: [
+                "yosemite",
+            ],
+        ),
+        (
+            id: "yosemite_rbmp_uazpatriot_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+            vehicles: [
+                "yosemite",
+            ],
+        ),
+        (
+            id: "yosemite_rf_uazpatriot_t2",
+            name: "Крепление на крыше 2",
+            slot: Roof,
+            fit: "dff_f46c691eea6523c2d48d8fa79d9c9a84",
+            vehicles: [
+                "yosemite",
+            ],
+        ),
+    ],
+)

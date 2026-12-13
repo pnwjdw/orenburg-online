@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "patriot",
+            name: "patriot",
+            handling: (
+                mass_kg: 10000.0,
+                center_of_mass_m: (0.0, 0.5547343, -0.0),
+                wheelbase_m: 3.6400042,
+                track_m: (2.012659, 2.0786202),
+                wheel_radius_m: 0.566868,
+                peak_power_kw: 767.6768,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 135.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.137427,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

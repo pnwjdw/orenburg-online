@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "lambocountnew",
+            name: "lambocountnew",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.18953635, -0.0),
+                wheelbase_m: 2.9699998,
+                track_m: (1.882, 1.86),
+                wheel_radius_m: 0.36665553,
+                peak_power_kw: 369.44446,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 355.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.1771097,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

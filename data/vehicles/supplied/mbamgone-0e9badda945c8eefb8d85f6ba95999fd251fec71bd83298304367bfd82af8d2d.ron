@@ -1,0 +1,64 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mbamgone",
+            name: "mbamgone",
+            handling: (
+                mass_kg: 1695.0,
+                center_of_mass_m: (0.0, 0.20584185, -0.0),
+                wheelbase_m: 2.992713,
+                track_m: (1.9281715, 1.8856996),
+                wheel_radius_m: 0.38732982,
+                peak_power_kw: 782.0,
+                drive: Awd(
+                    front_share: 0.44,
+                ),
+                steering_axle: Front,
+                forward_gears: 7,
+                front_brake_share: 0.6,
+                steering_lock_degrees: 45.0,
+                tire_grip: (
+                    longitudinal: 1.14,
+                    lateral: 1.13,
+                ),
+                anti_lock_brakes: true,
+                traction_control: true,
+                stability_control: true,
+                targets: (
+                    top_speed_kmh: 352.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 3.3,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "mbamgone",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "mbamgone_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "mbamgone",
+            vehicles: [
+                "mbamgone",
+            ],
+        ),
+        (
+            id: "mbamgone_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "mbamgone",
+            vehicles: [
+                "mbamgone",
+            ],
+        ),
+    ],
+)

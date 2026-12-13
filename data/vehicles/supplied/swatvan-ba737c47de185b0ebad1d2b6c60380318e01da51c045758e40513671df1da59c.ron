@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "swatvan",
+            name: "swatvan",
+            handling: (
+                mass_kg: 5000.0,
+                center_of_mass_m: (0.0, 1.3098074, -0.0),
+                wheelbase_m: 4.37278,
+                track_m: (2.4838219, 2.4838228),
+                wheel_radius_m: 0.57643294,
+                peak_power_kw: 253.33334,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.45,
+                steering_lock_degrees: 27.0,
+                targets: (
+                    top_speed_kmh: 110.0,
+                    measurement_speed_kmh: 88.0,
+                    acceleration_seconds: 10.721248,
+                    braking_distance_m: 30.666239,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

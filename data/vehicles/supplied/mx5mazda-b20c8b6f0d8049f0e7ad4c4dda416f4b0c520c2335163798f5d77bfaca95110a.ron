@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mx5mazda",
+            name: "mx5mazda",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.37057328, -0.0),
+                wheelbase_m: 2.5279999,
+                track_m: (1.5699999, 1.5739999),
+                wheel_radius_m: 0.3123935,
+                peak_power_kw: 184.72223,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 217.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

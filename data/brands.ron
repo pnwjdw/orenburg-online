@@ -1,0 +1,133 @@
+(
+    version: 1,
+    entries: {
+        "Пятёрочка": (
+            display: "Шестёрочка",
+            style: (foreground: (255, 242, 211), background: (174, 47, 43), mark: Six),
+        ),
+        "Магнит": (
+            display: "Магнотик",
+            style: (foreground: (255, 224, 200), background: (157, 41, 58), mark: Bars),
+        ),
+        "Магнит Косметик": (
+            display: "Магнотик Красота",
+            style: (foreground: (255, 235, 246), background: (139, 43, 102), mark: Orbit),
+        ),
+        "Север": (
+            display: "Северок",
+            style: (foreground: (136, 231, 255), background: (16, 54, 91), mark: Peak),
+        ),
+        "Лента": (
+            display: "Ленточка",
+            style: (foreground: (255, 205, 117), background: (35, 57, 110), mark: Fork),
+        ),
+        "Чижик": (
+            display: "Стрижик",
+            style: (foreground: (54, 45, 28), background: (245, 184, 76), mark: Fork),
+        ),
+        "Перекрёсток": (
+            display: "Развилка",
+            style: (foreground: (211, 255, 208), background: (24, 93, 79), mark: Fork),
+        ),
+        "Красное & Белое": (
+            display: "Алое и снежное",
+            style: (foreground: (255, 229, 239), background: (128, 40, 54), mark: Diamond),
+        ),
+        "Аптека плюс": (
+            display: "Аптека в плюсе",
+            style: (foreground: (222, 255, 240), background: (15, 123, 108), mark: Cross),
+        ),
+        "Апрель": (
+            display: "Апрелька",
+            style: (foreground: (189, 252, 236), background: (27, 85, 142), mark: Cross),
+        ),
+        "Вита": (
+            display: "Витамина",
+            style: (foreground: (248, 255, 217), background: (32, 113, 79), mark: Cross),
+        ),
+        "Сбербанк": (
+            display: "Сберегайка",
+            style: (foreground: (236, 255, 223), background: (0, 98, 76), mark: Stack),
+        ),
+        "ВТБ": (
+            display: "ВТБанкета",
+            style: (foreground: (211, 233, 255), background: (28, 72, 131), mark: Bars),
+        ),
+        "Альфа-Банк": (
+            display: "Бета-Банк",
+            style: (foreground: (249, 242, 222), background: (166, 52, 31), mark: Peak),
+        ),
+        "МТС": (
+            display: "Моя точка связи",
+            style: (foreground: (255, 237, 211), background: (169, 67, 55), mark: Diamond),
+        ),
+        "Билайн": (
+            display: "Билад",
+            style: (foreground: (255, 203, 86), background: (45, 46, 61), mark: Peak),
+        ),
+        "МегаФон": (
+            display: "МегаЗвон",
+            style: (foreground: (228, 250, 230), background: (28, 111, 97), mark: Orbit),
+        ),
+        "Лукойл": (
+            display: "Лукойлер",
+            style: (foreground: (255, 238, 216), background: (174, 66, 34), mark: Fork),
+        ),
+        "Газпромнефть": (
+            display: "Газпромчись",
+            style: (foreground: (225, 251, 255), background: (17, 100, 131), mark: Peak),
+        ),
+        "Вкусно — и точка": (
+            display: "Вкусно и запятая",
+            style: (foreground: (251, 190, 101), background: (40, 76, 62), mark: Diamond),
+        ),
+        "Бургер Кинг": (
+            display: "Бургер Князь",
+            style: (foreground: (247, 215, 164), background: (123, 52, 46), mark: Stack),
+        ),
+        "Додо Пицца": (
+            display: "Дядя Пицца",
+            style: (foreground: (255, 241, 222), background: (182, 71, 33), mark: Orbit),
+        ),
+        "Ozon": (
+            display: "Озоник",
+            style: (foreground: (232, 241, 255), background: (44, 60, 170), mark: Orbit),
+        ),
+        "Wildberries": (
+            display: "Дикие вишни",
+            style: (foreground: (255, 232, 248), background: (126, 54, 153), mark: Diamond),
+        ),
+        "DNS": (
+            display: "ДНСфера",
+            style: (foreground: (255, 170, 88), background: (62, 44, 37), mark: Orbit),
+        ),
+        "Мармелад": (
+            display: "Мармеладка",
+            style: (foreground: (104, 212, 196), background: (24, 46, 45), mark: Diamond),
+        ),
+        "Армада": (
+            display: "Армадон",
+            style: (foreground: (226, 156, 96), background: (57, 36, 30), mark: Peak),
+        ),
+        "Армада 2": (
+            display: "Армадон 2",
+            style: (foreground: (226, 156, 96), background: (57, 36, 30), mark: Peak),
+        ),
+        "ТРЦ КИТ": (
+            display: "ТРЦ Китоход",
+            style: (foreground: (142, 180, 244), background: (29, 43, 67), mark: Orbit),
+        ),
+        "Гулливер": (
+            display: "Гулливан",
+            style: (foreground: (213, 164, 230), background: (51, 39, 68), mark: Bars),
+        ),
+        "Степной ТК": (
+            display: "ТК Степной Поворот",
+            style: (foreground: (191, 214, 119), background: (42, 53, 30), mark: Fork),
+        ),
+        "ТК Мегаторг": (
+            display: "ТК Мегаприлавок",
+            style: (foreground: (236, 183, 203), background: (60, 37, 54), mark: Stack),
+        ),
+    },
+)

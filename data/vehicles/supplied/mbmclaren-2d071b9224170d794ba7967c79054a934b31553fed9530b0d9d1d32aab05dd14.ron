@@ -1,0 +1,88 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mbmclaren",
+            name: "mbmclaren",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.210331, -0.0),
+                wheelbase_m: 2.9720001,
+                track_m: (1.81, 1.734),
+                wheel_radius_m: 0.363716,
+                peak_power_kw: 395.83334,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 350.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 3.8986356,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "mbmclaren_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "mbmclaren_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "mbmclaren_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "mbmclaren_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mbmclaren_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "mbmclaren_fbmp",
+            vehicles: [
+                "mbmclaren",
+            ],
+        ),
+        (
+            id: "rbmp_mbmclaren_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "mbmclaren_rbmp",
+            vehicles: [
+                "mbmclaren",
+            ],
+        ),
+        (
+            id: "spl_mbmclaren_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "mbmclaren_spl",
+            vehicles: [
+                "mbmclaren",
+            ],
+        ),
+        (
+            id: "exh_mbmclaren_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "mbmclaren_exh",
+            vehicles: [
+                "mbmclaren",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "x7bmwfl",
+            name: "x7bmwfl",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.49719778, -0.0),
+                wheelbase_m: 3.4050066,
+                track_m: (1.8299999, 1.8319999),
+                wheel_radius_m: 0.44430697,
+                peak_power_kw: 236.78033,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.2212267,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "x7bmwfl_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "x7bmwfl_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "x7bmwfl_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "x7bmwfl_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_x7bmwfl_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "x7bmwfl_fbmp",
+            vehicles: [
+                "x7bmwfl",
+            ],
+        ),
+        (
+            id: "rbmp_x7bmwfl_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "x7bmwfl_rbmp",
+            vehicles: [
+                "x7bmwfl",
+            ],
+        ),
+        (
+            id: "spl_x7bmwfl_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "x7bmwfl_spl",
+            vehicles: [
+                "x7bmwfl",
+            ],
+        ),
+        (
+            id: "exh_x7bmwfl_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "x7bmwfl_exh",
+            vehicles: [
+                "x7bmwfl",
+            ],
+        ),
+    ],
+)

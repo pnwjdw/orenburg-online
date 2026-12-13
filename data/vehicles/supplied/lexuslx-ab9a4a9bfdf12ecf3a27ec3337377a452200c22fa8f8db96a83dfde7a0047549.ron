@@ -1,0 +1,94 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "lexuslx",
+            name: "lexuslx",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.60402447, -0.0),
+                wheelbase_m: 3.0149999,
+                track_m: (1.74, 1.73),
+                wheel_radius_m: 0.434811,
+                peak_power_kw: 293.87628,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 220.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "lexuslx_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "lexuslx_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "lexuslx_spl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_lexuslx_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "lexuslx_fbmp",
+            vehicles: [
+                "lexuslx",
+            ],
+        ),
+        (
+            id: "fbmp_lexuslx_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "lexuslx_fbmp",
+            vehicles: [
+                "lexuslx",
+            ],
+        ),
+        (
+            id: "rbmp_lexuslx_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "lexuslx_rbmp",
+            vehicles: [
+                "lexuslx",
+            ],
+        ),
+        (
+            id: "rbmp_lexuslx_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "lexuslx_rbmp",
+            vehicles: [
+                "lexuslx",
+            ],
+        ),
+        (
+            id: "spl_lexuslx_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "lexuslx_spl",
+            vehicles: [
+                "lexuslx",
+            ],
+        ),
+    ],
+)

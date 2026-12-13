@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "v2106azd",
+            name: "v2106azd",
+            handling: (
+                mass_kg: 1400.0,
+                center_of_mass_m: (0.0, 0.21282038, -0.0),
+                wheelbase_m: 2.507,
+                track_m: (1.67, 1.6999999),
+                wheel_radius_m: 0.310677,
+                peak_power_kw: 184.72223,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.52,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "v2106azd",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "v2106azd_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "v2106azd",
+            vehicles: [
+                "v2106azd",
+            ],
+        ),
+    ],
+)

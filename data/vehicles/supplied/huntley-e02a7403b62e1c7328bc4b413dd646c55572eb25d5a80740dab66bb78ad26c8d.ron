@@ -1,0 +1,94 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "huntley",
+            name: "huntley",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.44320422, -0.0),
+                wheelbase_m: 3.125,
+                track_m: (1.66, 1.68),
+                wheel_radius_m: 0.45265603,
+                peak_power_kw: 335.85858,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 230.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "huntley_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "huntley_rbmp",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "huntley_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_mb463w_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "huntley_fbmp",
+            vehicles: [
+                "huntley",
+            ],
+        ),
+        (
+            id: "fbmp_mb463w_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "huntley_fbmp",
+            vehicles: [
+                "huntley",
+            ],
+        ),
+        (
+            id: "rbmp_mb463w_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "huntley_rbmp",
+            vehicles: [
+                "huntley",
+            ],
+        ),
+        (
+            id: "rf_mb463w_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "huntley_rf",
+            vehicles: [
+                "huntley",
+            ],
+        ),
+        (
+            id: "rf_mb463wold_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "huntley_rf",
+            vehicles: [
+                "huntley",
+            ],
+        ),
+    ],
+)

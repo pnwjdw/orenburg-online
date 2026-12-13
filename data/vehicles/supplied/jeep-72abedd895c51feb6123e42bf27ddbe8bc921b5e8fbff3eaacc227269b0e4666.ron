@@ -1,0 +1,62 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "jeep",
+            name: "jeep",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.48925072, -0.0),
+                wheelbase_m: 2.974,
+                track_m: (1.6059998, 1.6139998),
+                wheel_radius_m: 0.39189395,
+                peak_power_kw: 335.85858,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 200.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "jeep_fbmp",
+                ),
+                (
+                    id: "mount_side_skirts",
+                    slot: SideSkirts,
+                    fit: "jeep_wg_l",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_jeepzj_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "jeep_fbmp",
+            vehicles: [
+                "jeep",
+            ],
+        ),
+        (
+            id: "rf_jeepzj_t1",
+            name: "Пороги 1",
+            slot: SideSkirts,
+            fit: "jeep_wg_l",
+            vehicles: [
+                "jeep",
+            ],
+        ),
+    ],
+)

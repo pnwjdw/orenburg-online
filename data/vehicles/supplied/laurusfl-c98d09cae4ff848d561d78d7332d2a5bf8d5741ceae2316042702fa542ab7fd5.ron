@@ -1,0 +1,156 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "laurusfl",
+            name: "laurusfl",
+            handling: (
+                mass_kg: 2145.0,
+                center_of_mass_m: (0.0, 0.3949143, -0.0),
+                wheelbase_m: 3.306,
+                track_m: (1.81, 1.8639998),
+                wheel_radius_m: 0.43270755,
+                peak_power_kw: 334.47913,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 305.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.498426,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "laurusfl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "laurusfl_wheel_cust10",
+            name: "Комплект дисков cust10",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust13",
+            name: "Комплект дисков cust13",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust15",
+            name: "Комплект дисков cust15",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust16",
+            name: "Комплект дисков cust16",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust18",
+            name: "Комплект дисков cust18",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust24",
+            name: "Комплект дисков cust24",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_cust26",
+            name: "Комплект дисков cust26",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+        (
+            id: "laurusfl_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "laurusfl",
+            vehicles: [
+                "laurusfl",
+            ],
+        ),
+    ],
+)

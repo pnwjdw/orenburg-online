@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "sweeper",
+            name: "sweeper",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.188655, -0.0),
+                wheelbase_m: 2.9359999,
+                track_m: (1.92, 1.8639998),
+                wheel_radius_m: 0.38160002,
+                peak_power_kw: 422.22223,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 375.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 3.654971,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

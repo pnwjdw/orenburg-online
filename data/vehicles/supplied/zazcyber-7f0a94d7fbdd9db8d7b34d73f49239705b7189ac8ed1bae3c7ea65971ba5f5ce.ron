@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "zazcyber",
+            name: "zazcyber",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.35425168, -0.0),
+                wheelbase_m: 2.312,
+                track_m: (1.3359998, 1.302),
+                wheel_radius_m: 0.31064555,
+                peak_power_kw: 466.93335,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.085177,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

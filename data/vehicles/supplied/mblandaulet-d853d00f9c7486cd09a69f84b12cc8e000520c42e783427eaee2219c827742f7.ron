@@ -1,0 +1,48 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mblandaulet",
+            name: "mblandaulet",
+            handling: (
+                mass_kg: 6000.0,
+                center_of_mass_m: (0.0, 0.7449041, -0.0),
+                wheelbase_m: 3.858,
+                track_m: (1.91, 1.91),
+                wheel_radius_m: 0.49618202,
+                peak_power_kw: 647.7273,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 220.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "mblandaulet_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "exh_mblandaulet_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "mblandaulet_exh",
+            vehicles: [
+                "mblandaulet",
+            ],
+        ),
+    ],
+)

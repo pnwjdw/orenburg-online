@@ -1,0 +1,100 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "mesa",
+            name: "mesa",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.77437496, -0.0),
+                wheelbase_m: 2.628,
+                track_m: (1.67, 1.68),
+                wheel_radius_m: 0.399395,
+                rear_wheel_radius_m: Some(0.399395),
+                peak_power_kw: 251.89392,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 150.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 43.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "mesa_exh_uaz469b_t1",
+            name: "Каркас кузова 1",
+            slot: Exhaust,
+            fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+            vehicles: [
+                "mesa",
+            ],
+        ),
+        (
+            id: "mesa_fbmp_uaz469b_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+            vehicles: [
+                "mesa",
+            ],
+        ),
+        (
+            id: "mesa_rbmp_uaz469b_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+            vehicles: [
+                "mesa",
+            ],
+        ),
+        (
+            id: "mesa_spl_uaz469b_t1",
+            name: "Запасное колесо 1",
+            slot: Spoiler,
+            fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+            vehicles: [
+                "mesa",
+            ],
+        ),
+        (
+            id: "mesa_spl_uaz469b_t2",
+            name: "Запасное колесо 2",
+            slot: Spoiler,
+            fit: "dff_3d6b5fc4f3c8793fab2b3503eef37c9c",
+            vehicles: [
+                "mesa",
+            ],
+        ),
+    ],
+)

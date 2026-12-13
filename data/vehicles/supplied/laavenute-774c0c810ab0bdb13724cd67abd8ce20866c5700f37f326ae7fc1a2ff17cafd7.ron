@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "laavenute",
+            name: "laavenute",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.28955868, -0.0),
+                wheelbase_m: 3.2869997,
+                track_m: (1.93, 1.9739999),
+                wheel_radius_m: 0.436938,
+                peak_power_kw: 527.8377,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 325.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.498426,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "laavenute_fbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "laavenute_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "laavenute_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "laavenute_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_laavenute_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "laavenute_fbmp",
+            vehicles: [
+                "laavenute",
+            ],
+        ),
+        (
+            id: "spl_laavenute_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "laavenute_spl",
+            vehicles: [
+                "laavenute",
+            ],
+        ),
+        (
+            id: "bnt_laavenute_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "laavenute_bnt",
+            vehicles: [
+                "laavenute",
+            ],
+        ),
+        (
+            id: "rf_laavenute_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "laavenute_rf",
+            vehicles: [
+                "laavenute",
+            ],
+        ),
+    ],
+)
