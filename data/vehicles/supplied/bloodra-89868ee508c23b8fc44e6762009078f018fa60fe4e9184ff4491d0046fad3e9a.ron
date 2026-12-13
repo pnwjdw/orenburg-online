@@ -1,0 +1,46 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bloodra",
+            name: "bloodra",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.18390223, -0.0),
+                wheelbase_m: 2.7810283,
+                track_m: (1.8232214, 1.8646992),
+                wheel_radius_m: 0.3520625,
+                peak_power_kw: 263.8889,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 290.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "bloodra",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "bloodra_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "bloodra",
+            vehicles: [
+                "bloodra",
+            ],
+        ),
+    ],
+)

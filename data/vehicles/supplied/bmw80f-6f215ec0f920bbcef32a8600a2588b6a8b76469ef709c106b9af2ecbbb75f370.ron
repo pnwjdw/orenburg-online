@@ -1,0 +1,133 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw80f",
+            name: "bmw80f",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23963125, -0.0),
+                wheelbase_m: 3.08,
+                track_m: (1.7099999, 1.7179999),
+                wheel_radius_m: 0.38193923,
+                peak_power_kw: 263.8889,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw80f_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw80f_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw80f_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw80f_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw80f_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw80f_fbmp",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "fbmp_bmw80f_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bmw80f_fbmp",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "rbmp_bmw80f_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw80f_rbmp",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "rbmp_bmw80f_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bmw80f_rbmp",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "spl_bmw80f_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw80f_spl",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "spl_bmw80f_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw80f_spl",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "spl_bmw80f_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "bmw80f_spl",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "exh_bmw80f_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw80f_exh",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+        (
+            id: "exh_bmw80f_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "bmw80f_exh",
+            vehicles: [
+                "bmw80f",
+            ],
+        ),
+    ],
+)

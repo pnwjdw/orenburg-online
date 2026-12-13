@@ -1,0 +1,88 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw750i",
+            name: "bmw750i",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.5101259, -0.0),
+                wheelbase_m: 3.334,
+                track_m: (1.762, 1.784),
+                wheel_radius_m: 0.3943985,
+                peak_power_kw: 314.86743,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.7972713,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw750i_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw750i_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw750i_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw750i_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw750i_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw750i_fbmp",
+            vehicles: [
+                "bmw750i",
+            ],
+        ),
+        (
+            id: "rbmp_bmw750i_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw750i_rbmp",
+            vehicles: [
+                "bmw750i",
+            ],
+        ),
+        (
+            id: "spl_bmw750i_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw750i_spl",
+            vehicles: [
+                "bmw750i",
+            ],
+        ),
+        (
+            id: "exh_bmw750i_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw750i_exh",
+            vehicles: [
+                "bmw750i",
+            ],
+        ),
+    ],
+)

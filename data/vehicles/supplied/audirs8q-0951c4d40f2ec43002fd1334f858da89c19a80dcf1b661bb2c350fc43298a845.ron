@@ -1,0 +1,158 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "audirs8q",
+            name: "audirs8q",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.47962, -0.0),
+                wheelbase_m: 3.2849998,
+                track_m: (1.8199999, 1.8339999),
+                wheel_radius_m: 0.4579,
+                peak_power_kw: 446.63193,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "audirs8q_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "audirs8q_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "audirs8q_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "audirs8q_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "audirs8q_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_audirs8q_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "audirs8q_fbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "fbmp_audirs8q_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "audirs8q_fbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "fbmp_audirs8q_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "audirs8q_fbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "rbmp_audirs8q_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "audirs8q_rbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "rbmp_audirs8q_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "audirs8q_rbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "rbmp_audirs8q_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "audirs8q_rbmp",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "spl_audirs8q_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "audirs8q_spl",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "spl_audirs8q_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "audirs8q_spl",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "spl_audirs8q_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "audirs8q_spl",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "bnt_audirs8q_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "audirs8q_bnt",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+        (
+            id: "exh_audirs8q_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "audirs8q_exh",
+            vehicles: [
+                "audirs8q",
+            ],
+        ),
+    ],
+)

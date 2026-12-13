@@ -1,0 +1,97 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw4z",
+            name: "bmw4z",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.24247453, -0.0),
+                wheelbase_m: 2.7199998,
+                track_m: (1.7259998, 1.7159998),
+                wheel_radius_m: 0.37459332,
+                peak_power_kw: 211.11111,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw4z_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw4z_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw4z_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw4z_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw4z_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw4z_fbmp",
+            vehicles: [
+                "bmw4z",
+            ],
+        ),
+        (
+            id: "rbmp_bmw4z_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw4z_rbmp",
+            vehicles: [
+                "bmw4z",
+            ],
+        ),
+        (
+            id: "spl_bmw4z_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw4z_spl",
+            vehicles: [
+                "bmw4z",
+            ],
+        ),
+        (
+            id: "spl_bmw4z_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw4z_spl",
+            vehicles: [
+                "bmw4z",
+            ],
+        ),
+        (
+            id: "exh_bmw4z_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw4z_exh",
+            vehicles: [
+                "bmw4z",
+            ],
+        ),
+    ],
+)

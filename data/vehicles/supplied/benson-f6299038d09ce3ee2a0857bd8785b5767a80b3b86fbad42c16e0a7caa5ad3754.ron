@@ -1,0 +1,108 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "benson",
+            name: "ГАЗ-3309",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 1.0650856, -0.0),
+                wheelbase_m: 3.978871,
+                track_m: (1.9143765, 2.13),
+                wheel_radius_m: 0.5222977,
+                rear_wheel_radius_m: Some(0.5222977),
+                peak_power_kw: 109.5,
+                first_gear_tractive_force_n: Some(17147.88),
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.62,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 95.0,
+                    measurement_speed_kmh: 76.0,
+                    acceleration_seconds: 16.0,
+                    braking_distance_m: 28.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "benson_exh_gaz3309a_t1",
+            name: "Кузов 1",
+            slot: Exhaust,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+        (
+            id: "benson_exh_gaz3309a_t2",
+            name: "Кузов 2",
+            slot: Exhaust,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+        (
+            id: "benson_fbmp_gaz3309a_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+        (
+            id: "benson_rbmp_gaz3309a_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+        (
+            id: "benson_rf_gaz3309a_t1",
+            name: "Обтекатель 1",
+            slot: Roof,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+        (
+            id: "benson_rf_gaz3309a_t2",
+            name: "Обтекатель 2",
+            slot: Roof,
+            fit: "dff_1beb898df8440eb49f9a9a1a5fb202f3",
+            vehicles: [
+                "benson",
+            ],
+        ),
+    ],
+)

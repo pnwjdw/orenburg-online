@@ -1,0 +1,23 @@
+// Паспорт Iseki TM 3200 AL, штатные колёса, механическая коробка и открытый кузов.
+// Координаты осей сняты с исходных GLB. Баланс момента, разгон и тормозной путь
+// являются целевыми настройками симуляции.
+(
+    version: 1,
+    vehicles: [(
+        id: "iseki_tm3200",
+        name: "Iseki TM 3200 AL",
+        handling: (
+            mass_kg: 620.0,
+            center_of_mass_m: (0.0, 0.52, 0.08),
+            wheelbase_m: 1.52,
+            track_m: (0.968368, 0.957844),
+            wheel_radius_m: 0.214970,
+            rear_wheel_radius_m: Some(0.327764),
+            peak_power_kw: 17.65,
+            drive: Awd(front_share: 0.38),
+            targets: (top_speed_kmh: 18.5, measurement_speed_kmh: 15.0, acceleration_seconds: 4.4, braking_distance_m: 3.6),
+        ),
+        mounts: [],
+    )],
+    parts: [],
+)

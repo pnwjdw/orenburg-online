@@ -1,0 +1,46 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw4mcsl",
+            name: "bmw4mcsl",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23444234, -0.0),
+                wheelbase_m: 3.1485846,
+                track_m: (1.7582299, 1.7283614),
+                wheel_radius_m: 0.38747743,
+                peak_power_kw: 290.2778,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 307.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw4mcsl_fbmp",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw4mcsl_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw4mcsl_fbmp",
+            vehicles: [
+                "bmw4mcsl",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,140 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw70g",
+            name: "bmw70g",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.38116926, -0.0),
+                wheelbase_m: 3.546,
+                track_m: (1.802, 1.806),
+                wheel_radius_m: 0.4187675,
+                peak_power_kw: 406.02902,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 41.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.8479533,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw70g_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw70g_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw70g_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "bmw70g_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw70g_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw70g_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw70g_fbmp",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "fbmp_bmw70g_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bmw70g_fbmp",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "rbmp_bmw70g_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw70g_rbmp",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "rbmp_bmw70g_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bmw70g_rbmp",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "spl_bmw70g_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw70g_spl",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "spl_bmw70g_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw70g_spl",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "rf_bmw70g_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "bmw70g_rf",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "exh_bmw70g_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw70g_exh",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+        (
+            id: "exh_bmw70g_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "bmw70g_exh",
+            vehicles: [
+                "bmw70g",
+            ],
+        ),
+    ],
+)

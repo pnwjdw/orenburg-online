@@ -1,0 +1,28 @@
+// Масса из пользовательского COMBINE. Геометрия осей измерена по исходной модели.
+// Мощность, распределение тяги и скорость заданы для симуляции сельхозмашины.
+(
+    version: 1,
+    vehicles: [(
+        id: "combine_deere",
+        name: "Комбайн John Deere",
+        handling: (
+            mass_kg: 8500.0,
+            center_of_mass_m: (0.0, 1.80, -0.20),
+            wheelbase_m: 4.111424,
+            track_m: (3.662000, 3.655867),
+            wheel_radius_m: 0.550000,
+            rear_wheel_radius_m: Some(0.390690),
+            peak_power_kw: 180.0,
+            drive: Awd(front_share: 0.70),
+            steering_axle: Rear,
+            targets: (
+                top_speed_kmh: 25.0,
+                measurement_speed_kmh: 20.0,
+                acceleration_seconds: 11.0,
+                braking_distance_m: 6.5,
+            ),
+        ),
+        mounts: [],
+    )],
+    parts: [],
+)

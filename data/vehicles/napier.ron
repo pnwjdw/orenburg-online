@@ -1,0 +1,29 @@
+// Пользовательская модель Napier. Геометрия осей измерена по исходным GLB.
+// Масса и целевая скорость из переданного Handlings.json. Остальные цели
+// подлежат проверке в автомобиле с подключённой физикой.
+(
+    version: 1,
+    vehicles: [(
+        id: "napier",
+        name: "Napier",
+        handling: (
+            mass_kg: 2100.0,
+            center_of_mass_m: (0.0, 0.53, 0.2),
+            wheelbase_m: 3.6369047,
+            track_m: (1.8698372, 1.5819999),
+            wheel_radius_m: 0.4116883,
+            peak_power_kw: 350.0,
+            drive: Rwd,
+            rear_cornering_stiffness: 1.95,
+            targets: (top_speed_kmh: 268.0, zero_to_hundred_seconds: 10.0, braking_100_to_zero_m: 63.0),
+        ),
+        mounts: [(id: "mount_wheels", slot: Wheels, fit: "napier_wheel_hubs")],
+    )],
+    parts: [(
+        id: "napier_wheels_whitewall",
+        name: "Шины с белой боковиной",
+        slot: Wheels,
+        fit: "napier_wheel_hubs",
+        vehicles: ["napier"],
+    )],
+)

@@ -1,0 +1,183 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw4m",
+            name: "bmw4m",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23444542, -0.0),
+                wheelbase_m: 3.1485846,
+                track_m: (1.7582299, 1.7283614),
+                wheel_radius_m: 0.38749945,
+                peak_power_kw: 290.2778,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 290.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw4m_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw4m_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw4m_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "bmw4m_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw4m_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw4m_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw4m_fbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw4m_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bmw4m_fbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw4m_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "bmw4m_fbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw4m_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw4m_rbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw4m_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bmw4m_rbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw4m_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "bmw4m_rbmp",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "spl_bmw4m_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw4m_spl",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "spl_bmw4m_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw4m_spl",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "spl_bmw4m_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "bmw4m_spl",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "spl_bmw4m_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "bmw4m_spl",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "rf_bmw4m_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "bmw4m_rf",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "exh_bmw4m_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw4m_exh",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "exh_bmw4m_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "bmw4m_exh",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+        (
+            id: "exh_bmw4m_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "bmw4m_exh",
+            vehicles: [
+                "bmw4m",
+            ],
+        ),
+    ],
+)

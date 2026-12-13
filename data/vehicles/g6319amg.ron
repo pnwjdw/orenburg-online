@@ -1,0 +1,46 @@
+// Заводские ориентиры Mercedes-AMG G 63 с Driver’s Package.
+// Колёсная база, колея и радиус измерены по исходной игровой модели.
+// Центр массы и тормозной путь подлежат измерению в симуляции.
+(
+    version: 1,
+    vehicles: [(
+        id: "g6319amg",
+        name: "Mercedes-AMG G 63",
+        handling: (
+            mass_kg: 2485.0,
+            center_of_mass_m: (0.0, 0.82, 0.0),
+            wheelbase_m: 3.0584993,
+            track_m: (1.8021758, 1.8321462),
+            wheel_radius_m: 0.43627146,
+            peak_power_kw: 430.0,
+            drive: Awd(front_share: 0.4),
+            drive_selector: LowRange(reduction: 2.93),
+            stability_control: true,
+            targets: (top_speed_kmh: 240.0, zero_to_hundred_seconds: 4.5, braking_100_to_zero_m: 43.0),
+        ),
+        mounts: [
+            (id: "mount_front_bumper", slot: FrontBumper, fit: "g6319amg_front"),
+            (id: "mount_rear_bumper", slot: RearBumper, fit: "g6319amg_rear"),
+            (id: "mount_spoiler", slot: Spoiler, fit: "g6319amg_spoiler"),
+            (id: "mount_hood", slot: Hood, fit: "g6319amg_hood"),
+            (id: "mount_roof", slot: Roof, fit: "g6319amg_roof"),
+            (id: "mount_exhaust", slot: Exhaust, fit: "g6319amg_exhaust"),
+        ],
+    )],
+    parts: [
+        (id: "fbmp_g6319amg_t1", name: "Передний бампер 1", slot: FrontBumper, fit: "g6319amg_front", vehicles: ["g6319amg"]),
+        (id: "fbmp_g6319amg_t2", name: "Передний бампер 2", slot: FrontBumper, fit: "g6319amg_front", vehicles: ["g6319amg"]),
+        (id: "fbmp_g6319amg_t3", name: "Передний бампер 3", slot: FrontBumper, fit: "g6319amg_front", vehicles: ["g6319amg"]),
+        (id: "fbmp_g6319amg_t4", name: "Передний бампер 4", slot: FrontBumper, fit: "g6319amg_front", vehicles: ["g6319amg"]),
+        (id: "rbmp_g6319amg_t1", name: "Задний бампер 1", slot: RearBumper, fit: "g6319amg_rear", vehicles: ["g6319amg"]),
+        (id: "rbmp_g6319amg_t2", name: "Задний бампер 2", slot: RearBumper, fit: "g6319amg_rear", vehicles: ["g6319amg"]),
+        (id: "spl_g6319amg_t1", name: "Накладка двери багажника 1", slot: Spoiler, fit: "g6319amg_spoiler", vehicles: ["g6319amg"]),
+        (id: "spl_g6319amg_t2", name: "Запасное колесо 1", slot: Spoiler, fit: "g6319amg_spoiler", vehicles: ["g6319amg"]),
+        (id: "spl_g6319amg_t3", name: "Запасное колесо 2", slot: Spoiler, fit: "g6319amg_spoiler", vehicles: ["g6319amg"]),
+        (id: "bnt_g6319amg_t1", name: "Накладка капота", slot: Hood, fit: "g6319amg_hood", vehicles: ["g6319amg"]),
+        (id: "rf_g6319amg_t1", name: "Комплект крыши со спойлером", slot: Roof, fit: "g6319amg_roof", vehicles: ["g6319amg"]),
+        (id: "rf_g6319amg_t2", name: "Задний спойлер крыши", slot: Roof, fit: "g6319amg_roof", vehicles: ["g6319amg"]),
+        (id: "exh_g6319amg_t1", name: "Выхлоп 1", slot: Exhaust, fit: "g6319amg_exhaust", vehicles: ["g6319amg"]),
+        (id: "exh_g6319amg_t2", name: "Выхлоп 2", slot: Exhaust, fit: "g6319amg_exhaust", vehicles: ["g6319amg"]),
+    ],
+)

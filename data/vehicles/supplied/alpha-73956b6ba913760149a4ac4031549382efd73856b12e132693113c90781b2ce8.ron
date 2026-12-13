@@ -1,0 +1,154 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "alpha",
+            name: "alpha",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.28660455, -0.0),
+                wheelbase_m: 3.002,
+                track_m: (1.7039999, 1.6979998),
+                wheel_radius_m: 0.3810348,
+                peak_power_kw: 304.52176,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.8,
+                steering_lock_degrees: 38.0,
+                targets: (
+                    top_speed_kmh: 270.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.7972713,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "alpha",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "alpha_wheel_cust10",
+            name: "Комплект дисков cust10",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust13",
+            name: "Комплект дисков cust13",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust15",
+            name: "Комплект дисков cust15",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust16",
+            name: "Комплект дисков cust16",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust18",
+            name: "Комплект дисков cust18",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust24",
+            name: "Комплект дисков cust24",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_cust26",
+            name: "Комплект дисков cust26",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+        (
+            id: "alpha_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "alpha",
+            vehicles: [
+                "alpha",
+            ],
+        ),
+    ],
+)

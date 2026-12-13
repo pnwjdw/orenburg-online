@@ -1,0 +1,22 @@
+// Реальные точки осей и шины из пользовательского forklift. Параметры хода
+// подобраны для складского класса, окончательные значения измеряются в M3.
+(
+    version: 1,
+    vehicles: [(
+        id: "forklift",
+        name: "Вилочный погрузчик",
+        handling: (
+            mass_kg: 3500.0,
+            center_of_mass_m: (0.0, 0.53, 0.30),
+            wheelbase_m: 1.554562,
+            track_m: (0.98402255, 0.90),
+            wheel_radius_m: 0.2546,
+            peak_power_kw: 33.0,
+            drive: Fwd,
+            steering_axle: Rear,
+            targets: (top_speed_kmh: 18.0, measurement_speed_kmh: 15.0, acceleration_seconds: 4.0, braking_distance_m: 3.2),
+        ),
+        mounts: [],
+    )],
+    parts: [],
+)

@@ -1,0 +1,46 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw80g",
+            name: "bmw80g",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23934607, -0.0),
+                wheelbase_m: 3.1279998,
+                track_m: (1.758, 1.728),
+                wheel_radius_m: 0.38747743,
+                peak_power_kw: 290.2778,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 307.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw80g_fbmp",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw80g_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw80g_fbmp",
+            vehicles: [
+                "bmw80g",
+            ],
+        ),
+    ],
+)

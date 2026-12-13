@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "azlkart",
+            name: "azlkart",
+            handling: (
+                mass_kg: 1000.0,
+                center_of_mass_m: (0.0, 0.20686801, -0.0),
+                wheelbase_m: 1.221,
+                track_m: (0.79999995, 0.79999995),
+                wheel_radius_m: 0.18060002,
+                peak_power_kw: 11.515152,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 50.0,
+                    measurement_speed_kmh: 40.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 6.5600004,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

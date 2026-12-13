@@ -1,0 +1,29 @@
+// Оригинальный городской хэтчбек. Скорость/разгон/торможение — цели будущих поездок,
+// не результаты измерений. Детали С-1 не объявлены совместимыми с этим кузовом.
+(
+    version: 1,
+    vehicles: [(
+        id: "oren_h1",
+        name: "Орен Х-1",
+        handling: (
+            mass_kg: 1050.0,
+            center_of_mass_m: (0.0, 0.55, 0.0),
+            wheelbase_m: 2.42,
+            track_m: (1.46, 1.46),
+            wheel_radius_m: 0.29,
+            peak_power_kw: 66.194885,
+            drive: Fwd,
+            targets: (top_speed_kmh: 165.0, zero_to_hundred_seconds: 12.5, braking_100_to_zero_m: 40.0),
+        ),
+        mounts: [
+            (id: "mount_front_bumper", slot: FrontBumper, fit: "oren_h1_body"),
+            (id: "mount_rear_bumper", slot: RearBumper, fit: "oren_h1_body"),
+            (id: "mount_side_skirts", slot: SideSkirts, fit: "oren_h1_body"),
+            (id: "mount_spoiler", slot: Spoiler, fit: "oren_h1_body"),
+            (id: "mount_wheels", slot: Wheels, fit: "oren_h1_wheels_01"),
+        ],
+    )],
+    parts: [
+        (id: "oren_h1_roof_lip", name: "Козырёк задней двери", slot: Spoiler, fit: "oren_h1_body", vehicles: ["oren_h1"]),
+    ],
+)

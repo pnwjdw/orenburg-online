@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "austin",
+            name: "austin",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.5634974, -0.0),
+                wheelbase_m: 2.09547,
+                track_m: (1.1695976, 1.1535099),
+                wheel_radius_m: 0.39006117,
+                peak_power_kw: 96.72728,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 120.0,
+                    measurement_speed_kmh: 96.0,
+                    acceleration_seconds: 14.035089,
+                    braking_distance_m: 37.7856,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

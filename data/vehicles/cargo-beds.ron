@@ -1,0 +1,19 @@
+(
+    version: 1,
+    beds: [
+        (
+            id: "toyotatundra",
+            model_sha256: "960a7ef3c5a0171ff9e26b5f24395ca53163041d8b4976233a41a8dfd287794b",
+            geometry: (
+                floor_y: 0.97615,
+                opening_xz: ((-0.77, 1.34), (0.77, 3.17)),
+                walkable_xz: ((-0.6, 1.4), (0.6, 3.0)),
+                barrier_tops_y: (1.6113, 1.6113, 1.6113),
+                open_tailgate: Some((
+                    floor_end_z: 3.10,
+                    deck: ((-0.70, 0.790, 3.25), (0.70, 0.939, 3.82)),
+                )),
+            ),
+        ),
+    ],
+)

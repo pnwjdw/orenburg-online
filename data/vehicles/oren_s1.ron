@@ -1,0 +1,33 @@
+// Оригинальный городской седан. Характеристики ниже — цели измерительных поездок.
+(
+    version: 1,
+    vehicles: [(
+        id: "oren_s1",
+        name: "Орен С-1",
+        handling: (
+            mass_kg: 1250.0,
+            center_of_mass_m: (0.0, 0.55, 0.0),
+            wheelbase_m: 2.65,
+            track_m: (1.5, 1.5),
+            wheel_radius_m: 0.31,
+            peak_power_kw: 80.90486,
+            drive: Fwd,
+            front_brake_share: 0.68,
+            targets: (top_speed_kmh: 180.0, zero_to_hundred_seconds: 11.0, braking_100_to_zero_m: 40.0),
+        ),
+        mounts: [
+            (id: "mount_front_bumper", slot: FrontBumper, fit: "oren_s1_body"),
+            (id: "mount_rear_bumper", slot: RearBumper, fit: "oren_s1_body"),
+            (id: "mount_side_skirts", slot: SideSkirts, fit: "oren_s1_body"),
+            (id: "mount_spoiler", slot: Spoiler, fit: "oren_s1_body"),
+            (id: "mount_wheels", slot: Wheels, fit: "road_wheels_01"),
+        ],
+    )],
+    parts: [
+        (id: "oren_s1_front_tour", name: "Передний бампер Туринг", slot: FrontBumper, fit: "oren_s1_body", vehicles: ["oren_s1"]),
+        (id: "oren_s1_rear_tour", name: "Задний бампер Туринг", slot: RearBumper, fit: "oren_s1_body", vehicles: ["oren_s1"]),
+        (id: "oren_s1_skirts_tour", name: "Пороги Туринг", slot: SideSkirts, fit: "oren_s1_body", vehicles: ["oren_s1"]),
+        (id: "oren_s1_spoiler_low", name: "Низкий спойлер", slot: Spoiler, fit: "oren_s1_body", vehicles: ["oren_s1"]),
+        (id: "oren_s1_wheels_seven", name: "Семиспицевые диски", slot: Wheels, fit: "road_wheels_01", vehicles: ["oren_s1"]),
+    ],
+)

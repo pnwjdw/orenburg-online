@@ -1,0 +1,142 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw92m",
+            name: "bmw92m",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.23718616, -0.0),
+                wheelbase_m: 3.0379987,
+                track_m: (1.676, 1.652),
+                wheel_radius_m: 0.37355238,
+                peak_power_kw: 237.50002,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw92m_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw92m_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw92m_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw92m_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw92m_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw92m_fbmp",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw92m_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bmw92m_fbmp",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw92m_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "bmw92m_fbmp",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw92m_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw92m_rbmp",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw92m_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bmw92m_rbmp",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "spl_bmw92m_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw92m_spl",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "spl_bmw92m_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw92m_spl",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "spl_bmw92m_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "bmw92m_spl",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "exh_bmw92m_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw92m_exh",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+        (
+            id: "exh_bmw92m_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "bmw92m_exh",
+            vehicles: [
+                "bmw92m",
+            ],
+        ),
+    ],
+)

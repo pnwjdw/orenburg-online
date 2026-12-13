@@ -1,0 +1,176 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bmw5m",
+            name: "bmw5m",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.2474791, -0.0),
+                wheelbase_m: 3.27,
+                track_m: (1.784, 1.7179999),
+                wheel_radius_m: 0.38918296,
+                peak_power_kw: 290.2778,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bmw5m_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bmw5m_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bmw5m_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "bmw5m_bnt",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bmw5m_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bmw5m_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bmw5m_fbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw5m_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bmw5m_fbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw5m_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "bmw5m_fbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "fbmp_bmw5m_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "bmw5m_fbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw5m_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bmw5m_rbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "rbmp_bmw5m_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bmw5m_rbmp",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "spl_bmw5m_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bmw5m_spl",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "spl_bmw5m_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bmw5m_spl",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "spl_bmw5m_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "bmw5m_spl",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "bnt_bmw5m_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "bmw5m_bnt",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "bnt_bmw5m_t2",
+            name: "Накладка капота 2",
+            slot: Hood,
+            fit: "bmw5m_bnt",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "exh_bmw5m_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bmw5m_exh",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+        (
+            id: "exh_bmw5m_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "bmw5m_exh",
+            vehicles: [
+                "bmw5m",
+            ],
+        ),
+    ],
+)

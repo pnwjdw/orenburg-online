@@ -1,0 +1,115 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "bm850w",
+            name: "bm850w",
+            handling: (
+                mass_kg: 2145.0,
+                center_of_mass_m: (0.0, 0.21509148, -0.0),
+                wheelbase_m: 2.8089998,
+                track_m: (1.634, 1.62),
+                wheel_radius_m: 0.362,
+                peak_power_kw: 231.5625,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 38.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "bm850w_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "bm850w_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "bm850w_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "bm850w_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_bm850w_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "bm850w_fbmp",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "fbmp_bm850w_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "bm850w_fbmp",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "rbmp_bm850w_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "bm850w_rbmp",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "rbmp_bm850w_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "bm850w_rbmp",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "spl_bm850w_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "bm850w_spl",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "spl_bm850w_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "bm850w_spl",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+        (
+            id: "exh_bm850w_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "bm850w_exh",
+            vehicles: [
+                "bm850w",
+            ],
+        ),
+    ],
+)

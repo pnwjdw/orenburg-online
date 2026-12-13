@@ -1,0 +1,36 @@
+// Штатная геометрия кузова Square. Колёсная база, колея и радиус из точного GLB.
+// Ожидаемую заводскую динамику ещё проверяет серверный дорожный замер.
+(
+    version: 1,
+    vehicles: [(
+        id: "square",
+        name: "Mercedes-AMG G 63",
+        handling: (
+            mass_kg: 2500.0,
+            center_of_mass_m: (0.0, 0.80, 0.0),
+            wheelbase_m: 3.1926942,
+            track_m: (1.7787241, 1.7941941),
+            wheel_radius_m: 0.41253933,
+            peak_power_kw: 430.0,
+            drive: Awd(front_share: 0.4),
+            drive_selector: LowRange(reduction: 2.93),
+            stability_control: true,
+            targets: (top_speed_kmh: 220.0, zero_to_hundred_seconds: 4.7, braking_100_to_zero_m: 43.0),
+        ),
+        mounts: [
+            (id: "mount_side_skirts", slot: SideSkirts, fit: "g63_w464_square_sill"),
+            (id: "mount_hood", slot: Hood, fit: "g63_w464_square_hood"),
+            (id: "mount_spoiler", slot: Spoiler, fit: "g63_w464_square_spoiler"),
+            (id: "mount_roof", slot: Roof, fit: "g63_w464_square_roof"),
+        ],
+    )],
+    parts: [
+        (id: "g63_w464_side_skirts1", name: "Карбоновые пороги", slot: SideSkirts, fit: "g63_w464_square_sill", vehicles: ["square"]),
+        (id: "g63_w464_side_skirts2", name: "Длинные пороги", slot: SideSkirts, fit: "g63_w464_square_sill", vehicles: ["square"]),
+        (id: "g63_w464_hood1", name: "Капот 1", slot: Hood, fit: "g63_w464_square_hood", vehicles: ["square"]),
+        (id: "g63_w464_spoiler1", name: "Спойлер 1", slot: Spoiler, fit: "g63_w464_square_spoiler", vehicles: ["square"]),
+        (id: "g63_w464_spoiler2", name: "Спойлер 2", slot: Spoiler, fit: "g63_w464_square_spoiler", vehicles: ["square"]),
+        (id: "g63_w464_roof1", name: "Накладка крыши 1", slot: Roof, fit: "g63_w464_square_roof", vehicles: ["square"]),
+        (id: "g63_w464_roof2", name: "Накладка крыши 2", slot: Roof, fit: "g63_w464_square_roof", vehicles: ["square"]),
+    ],
+)

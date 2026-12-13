@@ -1,0 +1,194 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "audi4a6b",
+            name: "audi4a6b",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.43960154, -0.0),
+                wheelbase_m: 2.913,
+                track_m: (1.664, 1.674),
+                wheel_radius_m: 0.3638575,
+                peak_power_kw: 176.32576,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 231.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "audi4a6b_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "audi4a6b_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "audi4a6b_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "audi4a6b_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "audi4a6b_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_audi4a6b_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "audi4a6b_fbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "fbmp_audi4a6b_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "audi4a6b_fbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "fbmp_audi4a6b_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "audi4a6b_fbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "fbmp_audi4a6b_t4",
+            name: "Передний бампер 4",
+            slot: FrontBumper,
+            fit: "audi4a6b_fbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "rbmp_audi4a6b_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "audi4a6b_rbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "rbmp_audi4a6b_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "audi4a6b_rbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "rbmp_audi4a6b_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "audi4a6b_rbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "rbmp_audi4a6b_t4",
+            name: "Задний бампер 4",
+            slot: RearBumper,
+            fit: "audi4a6b_rbmp",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "spl_audi4a6b_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "audi4a6b_spl",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "spl_audi4a6b_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "audi4a6b_spl",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "spl_audi4a6b_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "audi4a6b_spl",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "spl_audi4a6b_t4",
+            name: "Спойлер 4",
+            slot: Spoiler,
+            fit: "audi4a6b_spl",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "rf_audi4a6b_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "audi4a6b_rf",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "exh_audi4a6b_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "audi4a6b_exh",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+        (
+            id: "exh_audi4a6b_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "audi4a6b_exh",
+            vehicles: [
+                "audi4a6b",
+            ],
+        ),
+    ],
+)

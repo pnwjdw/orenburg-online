@@ -1,0 +1,28 @@
+// Колёсная база и динамические ориентиры ГАЗ М-1 по музейным данным.
+// Шины и колея измерены на пользовательской модели после смены масштаба.
+// Разгон до 100 км/ч и тормозной путь пока стартовые цели для испытаний.
+(
+    version: 1,
+    vehicles: [(
+        id: "gaz_m1",
+        name: "ГАЗ М-1",
+        handling: (
+            mass_kg: 1370.0,
+            center_of_mass_m: (0.0, 0.65, 0.12),
+            wheelbase_m: 2.845,
+            track_m: (1.3242772, 1.3246297),
+            wheel_radius_m: 0.39417,
+            peak_power_kw: 36.775,
+            drive: Rwd,
+            rear_cornering_stiffness: 1.3,
+            forward_gears: 3,
+            targets: (top_speed_kmh: 105.0, zero_to_hundred_seconds: 51.0, braking_100_to_zero_m: 72.0),
+        ),
+        mounts: [(id: "mount_wheels", slot: Wheels, fit: "gaz_m1_wheels")],
+    )],
+    parts: [
+        (id: "romero_wheel_gn4", name: "Комплект дисков gn4", slot: Wheels, fit: "gaz_m1_wheels", vehicles: ["gaz_m1"]),
+        (id: "romero_wheel_lr1", name: "Комплект дисков lr1", slot: Wheels, fit: "gaz_m1_wheels", vehicles: ["gaz_m1"]),
+        (id: "romero_wheel_lr3", name: "Комплект дисков lr3", slot: Wheels, fit: "gaz_m1_wheels", vehicles: ["gaz_m1"]),
+    ],
+)
