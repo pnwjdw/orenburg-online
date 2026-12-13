@@ -1,0 +1,69 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chevycam",
+            name: "chevycam",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.2642965, -0.0),
+                wheelbase_m: 3.0909998,
+                track_m: (1.776, 1.7359998),
+                wheel_radius_m: 0.399895,
+                peak_power_kw: 446.63193,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 315.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "chevycam_fbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "chevycam_spl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_chevycam_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "chevycam_fbmp",
+            vehicles: [
+                "chevycam",
+            ],
+        ),
+        (
+            id: "spl_chevycam_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "chevycam_spl",
+            vehicles: [
+                "chevycam",
+            ],
+        ),
+        (
+            id: "spl_chevycam_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "chevycam_spl",
+            vehicles: [
+                "chevycam",
+            ],
+        ),
+    ],
+)

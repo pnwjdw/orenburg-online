@@ -1,0 +1,61 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ferra599x",
+            name: "ferra599x",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.20772159, -0.0),
+                wheelbase_m: 2.892,
+                track_m: (1.76, 1.736),
+                wheel_radius_m: 0.36862504,
+                rear_wheel_radius_m: Some(0.383671),
+                peak_power_kw: 382.6389,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 315.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.0330715,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "dff_fe880df5605be0ccbb6c2233b0cdeed8",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dff_fe880df5605be0ccbb6c2233b0cdeed8",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "ferra599x_exh_ferra430f_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dff_fe880df5605be0ccbb6c2233b0cdeed8",
+            vehicles: [
+                "ferra599x",
+            ],
+        ),
+        (
+            id: "ferra599x_spl_ferra430f_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "dff_fe880df5605be0ccbb6c2233b0cdeed8",
+            vehicles: [
+                "ferra599x",
+            ],
+        ),
+    ],
+)

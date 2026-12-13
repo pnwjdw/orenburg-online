@@ -1,0 +1,124 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "dodge70ch",
+            name: "dodge70ch",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.5235535, -0.0),
+                wheelbase_m: 3.0773382,
+                track_m: (1.699473, 1.7030852),
+                wheel_radius_m: 0.3679,
+                peak_power_kw: 365.42612,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 231.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dodge70ch_fbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "dodge70ch_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dodge70ch_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "dodge70ch_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_dodge70ch_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dodge70ch_fbmp",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "fbmp_dodge70ch_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dodge70ch_fbmp",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "spl_dodge70ch_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "dodge70ch_spl",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "spl_dodge70ch_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "dodge70ch_spl",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "rf_dodge70ch_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "dodge70ch_rf",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "rf_dodge70ch_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "dodge70ch_rf",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "exh_dodge70ch_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "dodge70ch_exh",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+        (
+            id: "exh_dodge70ch_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "dodge70ch_exh",
+            vehicles: [
+                "dodge70ch",
+            ],
+        ),
+    ],
+)

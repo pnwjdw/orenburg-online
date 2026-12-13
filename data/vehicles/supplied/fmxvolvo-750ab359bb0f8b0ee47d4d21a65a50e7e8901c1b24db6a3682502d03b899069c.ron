@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "fmxvolvo",
+            name: "fmxvolvo",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 1.2313691, -0.0),
+                wheelbase_m: 5.8831577,
+                track_m: (2.108, 2.0866652),
+                wheel_radius_m: 0.506251,
+                peak_power_kw: 364.64645,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 145.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

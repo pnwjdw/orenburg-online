@@ -1,0 +1,115 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "c63mb",
+            name: "c63mb",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.24038836, -0.0),
+                wheelbase_m: 3.032,
+                track_m: (1.672, 1.608),
+                wheel_radius_m: 0.378089,
+                peak_power_kw: 237.50002,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "c63mb_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "c63mb_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "c63mb_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "c63mb_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_c63mb_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "c63mb_fbmp",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "fbmp_c63mb_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "c63mb_fbmp",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "rbmp_c63mb_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "c63mb_rbmp",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "rbmp_c63mb_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "c63mb_rbmp",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "spl_c63mb_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "c63mb_spl",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "spl_c63mb_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "c63mb_spl",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+        (
+            id: "rf_c63mb_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "c63mb_rf",
+            vehicles: [
+                "c63mb",
+            ],
+        ),
+    ],
+)

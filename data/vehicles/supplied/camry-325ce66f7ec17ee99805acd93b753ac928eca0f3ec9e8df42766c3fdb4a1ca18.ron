@@ -1,0 +1,46 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "camry",
+            name: "camry",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.44116017, -0.0),
+                wheelbase_m: 3.0459998,
+                track_m: (1.6819999, 1.674),
+                wheel_radius_m: 0.3895203,
+                peak_power_kw: 176.32576,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 240.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "camry_spl",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "spl_camry_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "camry_spl",
+            vehicles: [
+                "camry",
+            ],
+        ),
+    ],
+)

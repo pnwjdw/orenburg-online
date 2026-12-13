@@ -1,0 +1,108 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chevysub",
+            name: "chevysub",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.6236778, -0.0),
+                wheelbase_m: 3.6127834,
+                track_m: (1.791909, 1.8764079),
+                wheel_radius_m: 0.44389623,
+                peak_power_kw: 293.87628,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 175.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "chevysub_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "chevysub_rbmp",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "chevysub_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "chevysub_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_chevysub_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "chevysub_fbmp",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+        (
+            id: "fbmp_chevysub_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "chevysub_fbmp",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+        (
+            id: "rbmp_chevysub_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "chevysub_rbmp",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+        (
+            id: "rbmp_chevysub_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "chevysub_rbmp",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+        (
+            id: "bnt_chevysub_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "chevysub_bnt",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+        (
+            id: "rf_chevysub_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "chevysub_rf",
+            vehicles: [
+                "chevysub",
+            ],
+        ),
+    ],
+)

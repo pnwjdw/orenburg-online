@@ -1,0 +1,152 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "elegant",
+            name: "elegant",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.36930025, -0.0),
+                wheelbase_m: 2.9586563,
+                track_m: (1.5362486, 1.5362486),
+                wheel_radius_m: 0.3494315,
+                peak_power_kw: 284.2203,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.48,
+                steering_lock_degrees: 35.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "elegant_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "elegant_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "elegant_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "elegant_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "elegant_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "elegant_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_elegant_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "elegant_fbmp",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "fbmp_elegant_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "elegant_fbmp",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "rbmp_elegant_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "elegant_rbmp",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "spl_elegant_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "elegant_spl",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "spl_elegant_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "elegant_spl",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "spl_elegant_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "elegant_spl",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "bnt_elegant_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "elegant_bnt",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "rf_elegant_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "elegant_rf",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "rf_elegant_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "elegant_rf",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+        (
+            id: "exh_elegant_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "elegant_exh",
+            vehicles: [
+                "elegant",
+            ],
+        ),
+    ],
+)

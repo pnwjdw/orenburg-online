@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ferramonza",
+            name: "ferramonza",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.1946259, -0.0),
+                wheelbase_m: 2.986,
+                track_m: (1.8199999, 1.79),
+                wheel_radius_m: 0.4155007,
+                peak_power_kw: 382.6389,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 300.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.0330715,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

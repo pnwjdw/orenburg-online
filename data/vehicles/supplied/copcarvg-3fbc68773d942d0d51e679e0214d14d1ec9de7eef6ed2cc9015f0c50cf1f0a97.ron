@@ -1,0 +1,82 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "copcarvg",
+            name: "copcarvg",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.45737195, -0.0),
+                wheelbase_m: 3.2707682,
+                track_m: (1.7319999, 1.751712),
+                wheel_radius_m: 0.3814,
+                peak_power_kw: 201.51515,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "copcarvg",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "copcarvg_wheel_cust30",
+            name: "Комплект дисков cust30",
+            slot: Wheels,
+            fit: "copcarvg",
+            vehicles: [
+                "copcarvg",
+            ],
+        ),
+        (
+            id: "copcarvg_wheel_lr1",
+            name: "Комплект дисков lr1",
+            slot: Wheels,
+            fit: "copcarvg",
+            vehicles: [
+                "copcarvg",
+            ],
+        ),
+        (
+            id: "copcarvg_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "copcarvg",
+            vehicles: [
+                "copcarvg",
+            ],
+        ),
+        (
+            id: "copcarvg_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "copcarvg",
+            vehicles: [
+                "copcarvg",
+            ],
+        ),
+        (
+            id: "copcarvg_wheel_sr5",
+            name: "Комплект дисков sr5",
+            slot: Wheels,
+            fit: "copcarvg",
+            vehicles: [
+                "copcarvg",
+            ],
+        ),
+    ],
+)

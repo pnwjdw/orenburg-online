@@ -1,0 +1,154 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "copcarsf",
+            name: "copcarsf",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.501061, -0.0),
+                wheelbase_m: 2.9112294,
+                track_m: (1.6406503, 1.6492183),
+                wheel_radius_m: 0.35288048,
+                peak_power_kw: 243.61742,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 190.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 9.74659,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "copcarsf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "copcarsf_wheel_cust10",
+            name: "Комплект дисков cust10",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust13",
+            name: "Комплект дисков cust13",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust15",
+            name: "Комплект дисков cust15",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust16",
+            name: "Комплект дисков cust16",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust18",
+            name: "Комплект дисков cust18",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust24",
+            name: "Комплект дисков cust24",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_cust26",
+            name: "Комплект дисков cust26",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+        (
+            id: "copcarsf_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "copcarsf",
+            vehicles: [
+                "copcarsf",
+            ],
+        ),
+    ],
+)

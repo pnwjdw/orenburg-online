@@ -1,0 +1,176 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "cullinanarm",
+            name: "cullinanarm",
+            handling: (
+                mass_kg: 3500.0,
+                center_of_mass_m: (0.0, 0.685411, -0.0),
+                wheelbase_m: 3.6023412,
+                track_m: (1.8235304, 1.8075743),
+                wheel_radius_m: 0.45233276,
+                peak_power_kw: 356.84976,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 250.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.8799453,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "cullinanarm_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "cullinanarm_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "cullinanarm_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "cullinanarm_rf",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "cullinanarm_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_cullinanarm_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "cullinanarm_fbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "fbmp_cullinanarm_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "cullinanarm_fbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "fbmp_cullinanarm_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "cullinanarm_fbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "rbmp_cullinanarm_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "cullinanarm_rbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "rbmp_cullinanarm_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "cullinanarm_rbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "rbmp_cullinanarm_t3",
+            name: "Задний бампер 3",
+            slot: RearBumper,
+            fit: "cullinanarm_rbmp",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "spl_cullinanarm_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "cullinanarm_spl",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "spl_cullinanarm_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "cullinanarm_spl",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "spl_cullinanarm_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "cullinanarm_spl",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "rf_cullinanarm_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "cullinanarm_rf",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "exh_cullinanarm_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "cullinanarm_exh",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "exh_cullinanarm_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "cullinanarm_exh",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+        (
+            id: "exh_cullinanarm_t3",
+            name: "Выхлоп 3",
+            slot: Exhaust,
+            fit: "cullinanarm_exh",
+            vehicles: [
+                "cullinanarm",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "copcarru",
+            name: "copcarru",
+            handling: (
+                mass_kg: 10000.0,
+                center_of_mass_m: (0.0, 0.70394164, -0.0),
+                wheelbase_m: 3.935,
+                track_m: (2.122, 2.18),
+                wheel_radius_m: 0.5262421,
+                peak_power_kw: 839.6465,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 170.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 8.354219,
+                    braking_distance_m: 42.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

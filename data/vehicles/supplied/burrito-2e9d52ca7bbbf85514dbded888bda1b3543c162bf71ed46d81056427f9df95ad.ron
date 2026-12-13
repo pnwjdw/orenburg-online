@@ -1,0 +1,79 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "burrito",
+            name: "burrito",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.84129375, -0.0),
+                wheelbase_m: 3.1009154,
+                track_m: (1.746, 1.876),
+                wheel_radius_m: 0.34856766,
+                rear_wheel_radius_m: Some(0.3487767),
+                peak_power_kw: 219.25568,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 28.0,
+                targets: (
+                    top_speed_kmh: 140.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.829543,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "burrito_bnt_gazelbus_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+            vehicles: [
+                "burrito",
+            ],
+        ),
+        (
+            id: "burrito_fbmp_gazelcrg_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+            vehicles: [
+                "burrito",
+            ],
+        ),
+        (
+            id: "burrito_fbmp_gazelcrg_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+            vehicles: [
+                "burrito",
+            ],
+        ),
+        (
+            id: "burrito_fbmp_gazelcrg_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "dff_60cf86471d2ce3489e26da35f71f5255",
+            vehicles: [
+                "burrito",
+            ],
+        ),
+    ],
+)

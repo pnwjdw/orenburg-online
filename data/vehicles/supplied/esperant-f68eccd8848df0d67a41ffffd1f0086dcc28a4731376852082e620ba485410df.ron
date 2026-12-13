@@ -1,0 +1,124 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "esperant",
+            name: "esperant",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.33874038, -0.0),
+                wheelbase_m: 2.9099998,
+                track_m: (1.772, 1.778),
+                wheel_radius_m: 0.36148846,
+                peak_power_kw: 211.11111,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 265.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.309942,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "esperant_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "esperant_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "esperant_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "esperant_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_esperant_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "esperant_fbmp",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "fbmp_esperant_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "esperant_fbmp",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "rbmp_esperant_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "esperant_rbmp",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "rbmp_esperant_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "esperant_rbmp",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "spl_esperant_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "esperant_spl",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "spl_esperant_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "esperant_spl",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "rf_esperant_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "esperant_rf",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+        (
+            id: "rf_esperant_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "esperant_rf",
+            vehicles: [
+                "esperant",
+            ],
+        ),
+    ],
+)

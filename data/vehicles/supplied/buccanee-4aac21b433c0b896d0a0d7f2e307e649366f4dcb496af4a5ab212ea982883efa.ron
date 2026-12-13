@@ -1,0 +1,102 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "buccanee",
+            name: "buccanee",
+            handling: (
+                mass_kg: 2100.0,
+                center_of_mass_m: (0.0, 0.74352366, -0.0),
+                wheelbase_m: 3.072,
+                track_m: (1.746, 1.79),
+                wheel_radius_m: 0.34858972,
+                rear_wheel_radius_m: Some(0.3487451),
+                peak_power_kw: 143.57956,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 130.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.259567,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "buccanee_bnt_gazelcrg_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+        (
+            id: "buccanee_fbmp_gazelcrg_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+        (
+            id: "buccanee_fbmp_gazelcrg_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+        (
+            id: "buccanee_fbmp_gazelcrg_t3",
+            name: "Передний бампер 3",
+            slot: FrontBumper,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+        (
+            id: "buccanee_rbmp_gazelcrg_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+        (
+            id: "buccanee_rbmp_gazelcrg_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "dff_bb25977523ffb4a8c0ee6ec94e02dabc",
+            vehicles: [
+                "buccanee",
+            ],
+        ),
+    ],
+)

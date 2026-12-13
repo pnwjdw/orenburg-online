@@ -1,0 +1,154 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chevy69cam",
+            name: "chevy69cam",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.5531682, -0.0),
+                wheelbase_m: 3.027,
+                track_m: (1.7199999, 1.7250608),
+                wheel_radius_m: 0.37077397,
+                peak_power_kw: 365.42612,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 232.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "chevy69cam",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "chevy69cam_wheel_cust10",
+            name: "Комплект дисков cust10",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust13",
+            name: "Комплект дисков cust13",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust15",
+            name: "Комплект дисков cust15",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust16",
+            name: "Комплект дисков cust16",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust18",
+            name: "Комплект дисков cust18",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust24",
+            name: "Комплект дисков cust24",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_cust26",
+            name: "Комплект дисков cust26",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_gn4",
+            name: "Комплект дисков gn4",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_lr3",
+            name: "Комплект дисков lr3",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_sr3",
+            name: "Комплект дисков sr3",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+        (
+            id: "chevy69cam_wheel_sr4",
+            name: "Комплект дисков sr4",
+            slot: Wheels,
+            fit: "chevy69cam",
+            vehicles: [
+                "chevy69cam",
+            ],
+        ),
+    ],
+)

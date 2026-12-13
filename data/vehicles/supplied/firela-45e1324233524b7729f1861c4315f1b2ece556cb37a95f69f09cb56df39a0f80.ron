@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "firela",
+            name: "firela",
+            handling: (
+                mass_kg: 5500.0,
+                center_of_mass_m: (0.0, 1.2183561, -0.0),
+                wheelbase_m: 5.1169996,
+                track_m: (2.106, 1.8199999),
+                wheel_radius_m: 0.5718,
+                peak_power_kw: 362.84723,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.4,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 135.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.632643,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

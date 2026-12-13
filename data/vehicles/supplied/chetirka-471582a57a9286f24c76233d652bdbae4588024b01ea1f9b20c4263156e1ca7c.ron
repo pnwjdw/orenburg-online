@@ -1,0 +1,174 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chetirka",
+            name: "chetirka",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.35340136, -0.0),
+                wheelbase_m: 2.5668507,
+                track_m: (1.4463258, 1.388699),
+                wheel_radius_m: 0.3098395,
+                peak_power_kw: 233.46667,
+                drive: Fwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 29.0,
+                targets: (
+                    top_speed_kmh: 169.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 10.170354,
+                    braking_distance_m: 42.5,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "chetirka_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "chetirka_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "chetirka_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "chetirka_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "chetirka_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_chetirka_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "chetirka_fbmp",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "fbmp_chetirka_t2",
+            name: "Передний бампер 2",
+            slot: FrontBumper,
+            fit: "chetirka_fbmp",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "rbmp_chetirka_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "chetirka_rbmp",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "rbmp_chetirka_t2",
+            name: "Задний бампер 2",
+            slot: RearBumper,
+            fit: "chetirka_rbmp",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "spl_chetirka_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "chetirka_spl",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "spl_chetirka_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "chetirka_spl",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "spl_chetirka_t3",
+            name: "Спойлер 3",
+            slot: Spoiler,
+            fit: "chetirka_spl",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "bnt_chetirka_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "chetirka_bnt",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "bnt_chetirka_t2",
+            name: "Накладка капота 2",
+            slot: Hood,
+            fit: "chetirka_bnt",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "bnt_chetirka_t3",
+            name: "Накладка капота 3",
+            slot: Hood,
+            fit: "chetirka_bnt",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "rf_chetirka_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "chetirka_rf",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "rf_chetirka_t2",
+            name: "Накладка крыши 2",
+            slot: Roof,
+            fit: "chetirka_rf",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+        (
+            id: "rf_chetirka_t3",
+            name: "Накладка крыши 3",
+            slot: Roof,
+            fit: "chetirka_rf",
+            vehicles: [
+                "chetirka",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,61 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "fm13volvo",
+            name: "fm13volvo",
+            handling: (
+                mass_kg: 3800.0,
+                center_of_mass_m: (0.0, 0.9397206, -0.0),
+                wheelbase_m: 4.5528965,
+                track_m: (2.140802, 2.14),
+                wheel_radius_m: 0.5062002,
+                rear_wheel_radius_m: Some(0.50620157),
+                peak_power_kw: 501.38892,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 155.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 5.3163214,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "dff_f3fdcebfef027a87d53bef3552d949c4",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "dff_f3fdcebfef027a87d53bef3552d949c4",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fm13volvo_fbmp_vol16fh_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "dff_f3fdcebfef027a87d53bef3552d949c4",
+            vehicles: [
+                "fm13volvo",
+            ],
+        ),
+        (
+            id: "fm13volvo_rf_vol16fh_t1",
+            name: "Обтекатель 1",
+            slot: Roof,
+            fit: "dff_f3fdcebfef027a87d53bef3552d949c4",
+            vehicles: [
+                "fm13volvo",
+            ],
+        ),
+    ],
+)

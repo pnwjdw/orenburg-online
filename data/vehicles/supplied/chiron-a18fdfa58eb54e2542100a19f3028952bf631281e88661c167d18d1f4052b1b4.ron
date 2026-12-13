@@ -1,0 +1,57 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chiron",
+            name: "chiron",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.20384517, -0.0),
+                wheelbase_m: 2.981,
+                track_m: (1.914, 1.8359998),
+                wheel_radius_m: 0.39156997,
+                peak_power_kw: 448.61115,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 420.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 3.4399726,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "chiron_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "exh_chiron_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "chiron_exh",
+            vehicles: [
+                "chiron",
+            ],
+        ),
+        (
+            id: "exh_chiron_t2",
+            name: "Выхлоп 2",
+            slot: Exhaust,
+            fit: "chiron_exh",
+            vehicles: [
+                "chiron",
+            ],
+        ),
+    ],
+)

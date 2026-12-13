@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ferraenzo",
+            name: "ferraenzo",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.189249, -0.0),
+                wheelbase_m: 2.916798,
+                track_m: (1.8201666, 1.868352),
+                wheel_radius_m: 0.3709988,
+                peak_power_kw: 316.66666,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 348.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.873295,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

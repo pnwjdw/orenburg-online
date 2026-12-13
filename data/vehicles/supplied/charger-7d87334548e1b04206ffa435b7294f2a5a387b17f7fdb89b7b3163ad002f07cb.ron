@@ -1,0 +1,97 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "charger",
+            name: "charger",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.3440492, -0.0),
+                wheelbase_m: 3.3579998,
+                track_m: (1.7219999, 1.7099999),
+                wheel_radius_m: 0.41260603,
+                peak_power_kw: 365.42612,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 290.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 6.497726,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "charger_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "charger_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "charger_spl",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "charger_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_charger_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "charger_fbmp",
+            vehicles: [
+                "charger",
+            ],
+        ),
+        (
+            id: "rbmp_charger_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "charger_rbmp",
+            vehicles: [
+                "charger",
+            ],
+        ),
+        (
+            id: "spl_charger_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "charger_spl",
+            vehicles: [
+                "charger",
+            ],
+        ),
+        (
+            id: "spl_charger_t2",
+            name: "Спойлер 2",
+            slot: Spoiler,
+            fit: "charger_spl",
+            vehicles: [
+                "charger",
+            ],
+        ),
+        (
+            id: "rf_charger_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "charger_rf",
+            vehicles: [
+                "charger",
+            ],
+        ),
+    ],
+)

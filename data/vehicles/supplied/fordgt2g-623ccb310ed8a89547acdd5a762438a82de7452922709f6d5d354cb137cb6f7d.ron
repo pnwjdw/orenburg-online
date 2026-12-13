@@ -1,0 +1,90 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "fordgt2g",
+            name: "fordgt2g",
+            handling: (
+                mass_kg: 2200.0,
+                center_of_mass_m: (0.0, 0.18856488, -0.0),
+                wheelbase_m: 2.9699998,
+                track_m: (1.8379999, 1.804),
+                wheel_radius_m: 0.391455,
+                peak_power_kw: 382.6389,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 45.0,
+                targets: (
+                    top_speed_kmh: 370.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.0330715,
+                    braking_distance_m: 39.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_front_bumper",
+                    slot: FrontBumper,
+                    fit: "fordgt2g_fbmp",
+                ),
+                (
+                    id: "mount_rear_bumper",
+                    slot: RearBumper,
+                    fit: "fordgt2g_rbmp",
+                ),
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "fordgt2g_spl",
+                ),
+                (
+                    id: "mount_exhaust",
+                    slot: Exhaust,
+                    fit: "fordgt2g_exh",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "fbmp_fordgt2g_t1",
+            name: "Передний бампер 1",
+            slot: FrontBumper,
+            fit: "fordgt2g_fbmp",
+            vehicles: [
+                "fordgt2g",
+            ],
+        ),
+        (
+            id: "rbmp_fordgt2g_t1",
+            name: "Задний бампер 1",
+            slot: RearBumper,
+            fit: "fordgt2g_rbmp",
+            vehicles: [
+                "fordgt2g",
+            ],
+        ),
+        (
+            id: "spl_fordgt2g_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "fordgt2g_spl",
+            vehicles: [
+                "fordgt2g",
+            ],
+        ),
+        (
+            id: "exh_fordgt2g_t1",
+            name: "Выхлоп 1",
+            slot: Exhaust,
+            fit: "fordgt2g_exh",
+            vehicles: [
+                "fordgt2g",
+            ],
+        ),
+    ],
+)

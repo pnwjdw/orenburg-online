@@ -1,0 +1,76 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ferrapur",
+            name: "ferrapur",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.35859987, -0.0),
+                wheelbase_m: 3.316,
+                track_m: (1.88, 1.86),
+                wheel_radius_m: 0.4096675,
+                peak_power_kw: 527.8377,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 310.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.498426,
+                    braking_distance_m: 40.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_spoiler",
+                    slot: Spoiler,
+                    fit: "ferrapur_spl",
+                ),
+                (
+                    id: "mount_hood",
+                    slot: Hood,
+                    fit: "ferrapur_bnt",
+                ),
+                (
+                    id: "mount_roof",
+                    slot: Roof,
+                    fit: "ferrapur_rf",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "spl_ferrapur_t1",
+            name: "Спойлер 1",
+            slot: Spoiler,
+            fit: "ferrapur_spl",
+            vehicles: [
+                "ferrapur",
+            ],
+        ),
+        (
+            id: "bnt_ferrapur_t1",
+            name: "Накладка капота 1",
+            slot: Hood,
+            fit: "ferrapur_bnt",
+            vehicles: [
+                "ferrapur",
+            ],
+        ),
+        (
+            id: "rf_ferrapur_t1",
+            name: "Накладка крыши 1",
+            slot: Roof,
+            fit: "ferrapur_rf",
+            vehicles: [
+                "ferrapur",
+            ],
+        ),
+    ],
+)

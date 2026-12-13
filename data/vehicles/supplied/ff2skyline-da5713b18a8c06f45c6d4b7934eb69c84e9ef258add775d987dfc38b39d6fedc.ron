@@ -1,0 +1,32 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "ff2skyline",
+            name: "ff2skyline",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.36386305, -0.0),
+                wheelbase_m: 2.9399996,
+                track_m: (1.5999999, 1.632),
+                wheel_radius_m: 0.39313594,
+                peak_power_kw: 487.23483,
+                drive: Awd(
+                    front_share: 0.5,
+                ),
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 42.0,
+                targets: (
+                    top_speed_kmh: 280.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.873295,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

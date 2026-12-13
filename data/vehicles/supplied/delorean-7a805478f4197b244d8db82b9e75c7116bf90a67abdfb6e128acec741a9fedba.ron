@@ -1,0 +1,30 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "delorean",
+            name: "delorean",
+            handling: (
+                mass_kg: 1800.0,
+                center_of_mass_m: (0.0, 0.26124585, -0.0),
+                wheelbase_m: 2.7089999,
+                track_m: (1.7079998, 1.756),
+                wheel_radius_m: 0.34323126,
+                peak_power_kw: 302.27274,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.48,
+                steering_lock_degrees: 40.0,
+                targets: (
+                    top_speed_kmh: 200.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 4.1771097,
+                    braking_distance_m: 38.0,
+                ),
+            ),
+            mounts: [],
+        ),
+    ],
+    parts: [],
+)

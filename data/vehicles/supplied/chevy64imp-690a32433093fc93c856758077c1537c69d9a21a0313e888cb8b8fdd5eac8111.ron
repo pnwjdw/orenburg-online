@@ -1,0 +1,55 @@
+(
+    version: 1,
+    vehicles: [
+        (
+            id: "chevy64imp",
+            name: "chevy64imp",
+            handling: (
+                mass_kg: 3385.0,
+                center_of_mass_m: (0.0, 0.59853345, -0.0),
+                wheelbase_m: 3.3280392,
+                track_m: (1.8195285, 1.7224011),
+                wheel_radius_m: 0.36753798,
+                peak_power_kw: 308.58203,
+                drive: Rwd,
+                steering_axle: Front,
+                forward_gears: 5,
+                front_brake_share: 0.5,
+                steering_lock_degrees: 30.0,
+                targets: (
+                    top_speed_kmh: 200.0,
+                    measurement_speed_kmh: 100.0,
+                    acceleration_seconds: 7.694676,
+                    braking_distance_m: 41.0,
+                ),
+            ),
+            mounts: [
+                (
+                    id: "mount_wheels",
+                    slot: Wheels,
+                    fit: "chevy64imp",
+                ),
+            ],
+        ),
+    ],
+    parts: [
+        (
+            id: "chevy64imp_wheel_cust23",
+            name: "Комплект дисков cust23",
+            slot: Wheels,
+            fit: "chevy64imp",
+            vehicles: [
+                "chevy64imp",
+            ],
+        ),
+        (
+            id: "chevy64imp_wheel_or1",
+            name: "Комплект дисков or1",
+            slot: Wheels,
+            fit: "chevy64imp",
+            vehicles: [
+                "chevy64imp",
+            ],
+        ),
+    ],
+)
